@@ -41,7 +41,7 @@ Try it as a tool: the [call recording laws checker](https://superscribe.io/tools
 | [data/jurisdictions.json](data/jurisdictions.json) | The same records with sources and notes nested |
 | [data/sources.csv](data/sources.csv) | 402 sources: statutes, regulators, courts and secondary guides |
 | [data/openers.csv](data/openers.csv) | 37 polite ways to say "I record my calls, is that OK?" in the local language |
-| [data/jurisdictions/](data/jurisdictions) | The source files, one JSON per place. Edit these |
+| [data/jurisdictions/](https://github.com/Siim/call-recording-laws-dataset/tree/main/data/jurisdictions) | On GitHub: the source files, one JSON per place. Edit these |
 
 Of the 84 places, 53 let one participant record without asking and 31 need everyone to agree. That count is about a participant recording their own phone call. In most countries a business has extra duties, such as telling the other person at the start.
 
@@ -65,7 +65,8 @@ Of the 84 places, 53 let one participant record without asking and 31 need every
 ```python
 import pandas as pd
 
-laws = pd.read_csv("data/jurisdictions.csv")
+url = "https://raw.githubusercontent.com/Siim/call-recording-laws-dataset/main/data/jurisdictions.csv"
+laws = pd.read_csv(url)
 print(laws[laws.phoneConsent == "all-party"][["name", "statuteRef"]])
 ```
 
@@ -77,7 +78,7 @@ This is general information, not legal advice. A single label cannot carry every
 
 ## Corrections
 
-Laws change, and corrections are very welcome. Open an issue or a pull request with the place, the field and a link to the statute, regulator or court page. Edit the file in `data/jurisdictions/`, then run `node scripts/build.ts` (Node 22.18 or later).
+Laws change, and corrections are very welcome. Open an issue or a pull request [on GitHub](https://github.com/Siim/call-recording-laws-dataset) with the place, the field and a link to the statute, regulator or court page. Edit the file in `data/jurisdictions/`, then run `node scripts/build.ts` (Node 22.18 or later).
 
 ## Licence and credit
 
