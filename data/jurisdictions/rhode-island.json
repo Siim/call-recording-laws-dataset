@@ -1,0 +1,47 @@
+{
+  "slug": "rhode-island",
+  "name": "Rhode Island",
+  "kind": "us-state",
+  "code": "RI",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "You can record a call you take part in without asking the others. Rhode Island's wiretap law only forbids it when the purpose is a crime, a civil wrong or another harmful act.",
+  "phoneCalls": "Rhode Island's wiretap law (General Laws section 11-35-21) bans intercepting calls and other electronic communications, but not when you are a party to the call or one party agreed in advance. That exception does not cover a recording made to commit a crime, a civil wrong or any other harmful act. Federal law (18 U.S.C. 2511) follows the same one-party rule.",
+  "business": "Rhode Island sets no notice rule for a participant who records. If the other person may be in an all-party state such as California or Washington, announce the recording and get consent. Since 1 January 2026 the Rhode Island Data Transparency and Privacy Protection Act also covers businesses holding personal data of 35,000 Rhode Island customers, or 10,000 if data sales bring over 20% of revenue.",
+  "disclosure": "As a participant, your own consent is enough. Rhode Island law requires no beep or announcement. To record a call you are not part of, you need one participant's consent before the recording starts.",
+  "penalties": "Up to 5 years in prison for illegal interception, disclosure or use. Victims can sue for the greatest of actual damages, $100 a day or $1,000, plus punitive damages and legal fees (General Laws 12-5.1-13).",
+  "statuteRef": "R.I. Gen. Laws 11-35-21",
+  "notes": [
+    "In-person conversations follow the same rule. Consent matters only where the speaker can reasonably expect privacy, so open talk in public places can be recorded.",
+    "Rhode Island's exception also fails for any 'injurious' purpose, a wider test than the federal law's crime or civil wrong test."
+  ],
+  "sources": [
+    {
+      "title": "Rhode Island General Laws 11-35-21 (Rhode Island General Assembly)",
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE11/11-35/11-35-21.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "R.I. Gen. Laws 11-35-21, FindLaw copy current to January 2026",
+      "url": "https://codes.findlaw.com/ri/title-11-criminal-offenses/ri-gen-laws-sect-11-35-21/",
+      "kind": "secondary"
+    },
+    {
+      "title": "18 U.S.C. 2511, federal Wiretap Act (govinfo)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partI-chap119-sec2511.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Rhode Island recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/rhode-island/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Rhode Island data privacy laws (RecordingLaw, reviewed August 2026)",
+      "url": "https://www.recordinglaw.com/us-laws/data-privacy-laws/rhode-island-data-privacy-laws/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

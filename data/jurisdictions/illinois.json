@@ -1,0 +1,48 @@
+{
+  "slug": "illinois",
+  "name": "Illinois",
+  "kind": "us-state",
+  "code": "IL",
+  "region": "us",
+  "phoneConsent": "all-party",
+  "summary": "Everyone on a private call must agree before you record it. Illinois makes secretly recording a private conversation a felony, so tell people at the start that you record.",
+  "phoneCalls": "The Illinois eavesdropping law (720 ILCS 5/14-2) bans using a device to secretly record a private conversation you take part in unless all other parties consent. Its definition of a private conversation (14-1) expressly includes talk carried by wire, so a phone call counts when at least one person reasonably expects privacy. The same rule covers face-to-face talks. Federal law is one-party, but this stricter rule governs.",
+  "business": "Announce recording at the start of every call, before the conversation begins. If a caller hears that the call may be recorded and stays on the line, that probably counts as implied consent. Illinois law may also apply when you call someone in Illinois from another state. Recordings made in breach of the law generally cannot be used as evidence in court.",
+  "disclosure": "A clear yes from everyone is safest. Implied consent probably also counts: a person who is told the call is recorded and keeps talking. A recording that everyone knows about is also not \"surreptitious\", which the law defines as made by stealth, deception, secrecy or concealment.",
+  "penalties": "A first offense is a Class 4 felony (1-3 years in prison, fines up to $25,000). Repeat offenses, or recording a police officer or judge on duty, are Class 3. Victims can sue for actual and punitive damages.",
+  "statuteRef": "720 ILCS 5/14-1 and 14-2",
+  "notes": [
+    "Illinois rewrote this law in December 2014. The Illinois Supreme Court had struck down the old version because it banned recording even conversations nobody expected to be private (People v. Clark, 2014).",
+    "A 2015 law-firm guide read the separate rule on electronic communications as letting a party record calls. But the definition of a private conversation expressly covers talk transmitted by wire, so calls follow the all-party rule.",
+    "The law covers only private conversations, where at least one person reasonably expects privacy. Treat client calls as private. Talk where nobody can reasonably expect privacy, such as in a busy public place, falls outside the law."
+  ],
+  "sources": [
+    {
+      "title": "720 ILCS 5/14-1, Definitions (Illinois General Assembly)",
+      "url": "https://www.ilga.gov/documents/legislation/ilcs/documents/072000050K14-1.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "720 ILCS 5/14-2, Elements of the offense (Illinois General Assembly)",
+      "url": "https://www.ilga.gov/documents/legislation/ilcs/documents/072000050K14-2.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "People v. Clark, 2014 IL 115776 (Illinois Supreme Court)",
+      "url": "https://www.illinoiscourts.gov/Resources/ca28b038-deef-4e8b-ac0d-fc833b1af4fb/115776.pdf",
+      "kind": "court"
+    },
+    {
+      "title": "Littler: Illinois' newly amended eavesdropping statute poses challenges for employers (2015)",
+      "url": "https://www.littler.com/news-analysis/asap/illinois-newly-amended-eavesdropping-statute-poses-challenges-employers",
+      "kind": "secondary"
+    },
+    {
+      "title": "National Law Review: Amended Illinois eavesdropping statute raises compliance concerns (2015)",
+      "url": "https://natlawreview.com/article/amended-illinois-eavesdropping-statute-raises-compliance-concerns",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

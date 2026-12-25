@@ -1,0 +1,43 @@
+{
+  "slug": "florida",
+  "name": "Florida",
+  "kind": "us-state",
+  "code": "FL",
+  "region": "us",
+  "phoneConsent": "all-party",
+  "summary": "Everyone on the call must agree before you record it. Florida law makes recording a call or private conversation without all parties' prior consent a felony in most cases.",
+  "phoneCalls": "Florida Statutes section 934.03 forbids intercepting a wire, oral or electronic communication. For private callers, the main exception (paragraph 2(d)) requires prior consent from all parties, so taking part in the call is not enough. Narrow exceptions exist, for example for some recordings involving children.",
+  "business": "Announce recording at the start of every call and get agreement before recording begins. Florida's 2023 data privacy law (Florida Statutes 501.702 onward) only covers companies with over $1 billion in yearly revenue that also meet an online-ads, smart-speaker or app-store test, so most small firms are outside it.",
+  "disclosure": "Each person must agree before the recording starts. The statute does not set a method, so say at the start that you record and get a clear yes, captured on the recording.",
+  "penalties": "Recording without everyone's consent is a third-degree felony: up to 5 years in prison and a $5,000 fine. Victims can sue for actual damages, at least $100 a day or $1,000, plus punitive damages and legal fees.",
+  "statuteRef": "Fla. Stat. 934.03",
+  "notes": [
+    "A 2024 amendment (chapter 2024-131) lets a parent or guardian record a child's in-person conversation in limited cases, with the recording handed to police. The all-party rule is otherwise unchanged.",
+    "In-person talks are protected only where the speaker reasonably expects privacy; a speech at a public event, for example, can be recorded freely.",
+    "Civil claims need a Florida link: a Florida resident, or statements made in Florida (Cohen Brothers v. ME Corp., 2004)."
+  ],
+  "sources": [
+    {
+      "title": "Florida Statutes 934.03, Interception and disclosure of wire, oral, or electronic communications prohibited (2026)",
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0934/Sections/0934.03.html",
+      "kind": "statute"
+    },
+    {
+      "title": "Florida Statutes 934.10, Civil remedies (2026)",
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0900-0999/0934/Sections/0934.10.html",
+      "kind": "statute"
+    },
+    {
+      "title": "Florida Statutes 501.702, Definitions for the 2023 data privacy law (2026)",
+      "url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.702.html",
+      "kind": "statute"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Florida recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/florida/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "california",
+  "name": "California",
+  "kind": "us-state",
+  "code": "CA",
+  "region": "us",
+  "phoneConsent": "all-party",
+  "summary": "Everyone on the call must agree before you record it. California's Invasion of Privacy Act makes recording a confidential or mobile phone call without all parties' consent a crime and grounds for a lawsuit.",
+  "phoneCalls": "Penal Code 632 bans recording a confidential communication, including a phone call, without the consent of all parties. Penal Code 632.7 bans recording any call involving a mobile or cordless phone without everyone's consent, even if nothing private is said. The California Supreme Court held in 2021 (Smith v. LoanMe) that this applies to participants too, not only eavesdroppers.",
+  "business": "Announce the recording at the start of every call, before it begins. Businesses with yearly revenue of $26.625 million or more, or that buy, sell or share data of 100,000 or more Californians, must also follow the California Consumer Privacy Act: a notice at collection, and rights to know, delete, correct and opt out.",
+  "disclosure": "Tell everyone at the start, before recording, and get their agreement. A clear warning can mean the call is not confidential under section 632, but calls with a mobile or cordless phone still need everyone's consent under section 632.7. The law does not list approved methods.",
+  "penalties": "First offense: a fine up to $2,500 per violation, jail or prison, or both. Repeat offense: fine up to $10,000. People recorded can sue for $5,000 per violation or three times actual damages, whichever is greater.",
+  "statuteRef": "Cal. Penal Code 632 and 632.7",
+  "notes": [
+    "California's all-party rule also protects Californians called from one-party states (Kearney v. Salomon Smith Barney, California Supreme Court, 2006).",
+    "Senate Bill 690, signed on 30 September 2026, limits website-tracking lawsuits from 2027. It does not change the rules for recording calls."
+  ],
+  "sources": [
+    {
+      "title": "California Privacy Protection Agency: CCPA frequently asked questions",
+      "url": "https://cppa.ca.gov/faq.html",
+      "kind": "regulator"
+    },
+    {
+      "title": "California Penal Code 632 (FindLaw)",
+      "url": "https://codes.findlaw.com/ca/penal-code/pen-sect-632/",
+      "kind": "secondary"
+    },
+    {
+      "title": "California Penal Code 632.7 (FindLaw)",
+      "url": "https://codes.findlaw.com/ca/penal-code/pen-sect-632-7/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: California recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/california/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Crowell: California Governor signs SB 690 (October 2026)",
+      "url": "https://www.crowell.com/en/insights/client-alerts/california-governor-signs-sb-690-limiting-private-right-of-action-under-cipas-pen-register-and-trap-and-trace-provisions",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

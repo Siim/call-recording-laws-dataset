@@ -1,0 +1,48 @@
+{
+  "slug": "washington",
+  "name": "Washington",
+  "kind": "us-state",
+  "code": "WA",
+  "region": "us",
+  "phoneConsent": "all-party",
+  "summary": "Everyone on the call must agree before you record it. Under Washington's privacy act, a clear announcement to all parties counts as consent, as long as the announcement itself is recorded.",
+  "phoneCalls": "Washington's privacy act (RCW 9.73.030) bans recording a private phone call or other private electronic communication without the consent of all participants. It binds individuals, companies and the state, for calls between points inside or outside Washington. Only one party's consent is needed for emergency reports, threats or extortion, anonymous or repeated calls, calls at an extremely inconvenient hour, and hostage situations.",
+  "business": "Start each call with a clear statement that it is being recorded, make sure every party hears it, and keep it on the recording. The law binds companies too. Recordings made without consent generally cannot be used as evidence in Washington courts (RCW 9.73.050). There is no general consumer privacy law, but the My Health My Data Act covers consumer health data.",
+  "disclosure": "Consent can be given outright, or through an announcement made to all parties in any reasonably effective way and recorded with the call. Courts treat someone who knows a recording is under way as having consented (State v. Townsend, 2002).",
+  "penalties": "Gross misdemeanor: up to 364 days in jail, a fine up to $5,000, or both. Victims can sue for actual damages, including mental suffering, or $100 a day up to $1,000, plus legal fees.",
+  "statuteRef": "RCW 9.73.030",
+  "notes": [
+    "In-person private conversations follow the same all-party rule. Courts weigh the setting and whether others were present; talk in public or with a third party present is usually not private (State v. Clark, 1996).",
+    "Whether a business call counts as private is decided case by case. The safe course is to treat every call as private and announce the recording.",
+    "The section was last amended in 2021; the all-party consent rule itself is unchanged."
+  ],
+  "sources": [
+    {
+      "title": "RCW 9.73.030, intercepting or recording private communications (Washington State Legislature)",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.73.030",
+      "kind": "statute"
+    },
+    {
+      "title": "RCW 9.73.080, penalties (Washington State Legislature)",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.73.080",
+      "kind": "statute"
+    },
+    {
+      "title": "RCW 9A.20.021, maximum sentences (Washington State Legislature)",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=9A.20.021",
+      "kind": "statute"
+    },
+    {
+      "title": "RCW 9.73.060, civil action for damages (Washington State Legislature)",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=9.73.060",
+      "kind": "statute"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Washington recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/washington/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "cyprus",
+  "name": "Cyprus",
+  "kind": "country",
+  "code": "CY",
+  "region": "eu",
+  "phoneConsent": "all-party",
+  "summary": "Everyone on the call must agree before you record it. Cyprus law makes recording a private call or conversation a crime unless every participant has given prior express approval.",
+  "phoneCalls": "The Protection of the Secrecy of Private Communication Law (92(I)/1996) makes it a crime to intercept or monitor any private communication, and monitoring includes listening to or recording it with any device. The exception needs the prior express approval of everyone who makes and everyone who receives the communication. For obscene, annoying or threatening anonymous calls, the approval of one party is enough.",
+  "business": "GDPR and Cyprus's data protection law (125(I)/2018) apply. On top of that, the 1996 law requires prior express approval from everyone on the call, so get it before recording. Tell callers why you record and how long you keep recordings, and delete them when that purpose ends.",
+  "disclosure": "Ask before recording and get a clear yes from everyone on the call. The law asks for prior express approval, so a beep, or a notice that people simply talk through, carries risk.",
+  "penalties": "Up to 10 years in prison, a fine of up to EUR 100,000, or both. Disclosing or using the content of an unlawful recording is punished the same way.",
+  "statuteRef": "Law 92(I)/1996, section 3",
+  "openers": [
+    {
+      "lang": "el",
+      "language": "Greek",
+      "text": "Πριν ξεκινήσουμε: καταγράφω τις κλήσεις μου για να έχω ακριβείς σημειώσεις. Συμφωνείτε;"
+    }
+  ],
+  "notes": [
+    "Law 13(I)/2020 raised the maximum penalty from 5 to 10 years in prison and added a fine of up to EUR 100,000. A 2015 amendment had already raised it from 3 to 5 years.",
+    "The law protects any oral, written or electronic communication made where people reasonably expect privacy, so in-person conversations follow the same rule."
+  ],
+  "sources": [
+    {
+      "title": "Law 92(I)/1996 on the protection of the secrecy of private communication, as published in the Official Gazette (CyLaw)",
+      "url": "https://www.cylaw.org/nomoi/arith/1996_1_092.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "Amending Law 216(I)/2015 (CyLaw)",
+      "url": "https://www.cylaw.org/nomoi/arith/2015_1_216.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "Amending Law 13(I)/2020 (CyLaw)",
+      "url": "https://www.cylaw.org/nomoi/arith/2020_1_013.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "Law 92(I)/1996, consolidated text (CyLaw)",
+      "url": "https://www.cylaw.org/nomoi/enop/non-ind/1996_1_92/full.html",
+      "kind": "statute"
+    },
+    {
+      "title": "Commissioner for Personal Data Protection: Law 125(I)/2018 on personal data protection",
+      "url": "https://www.gov.cy/dataprotection/documents/archiki-selida-nomothesia-nomos-125i-2018/",
+      "kind": "regulator"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

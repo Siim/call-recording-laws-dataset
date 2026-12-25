@@ -1,0 +1,47 @@
+{
+  "slug": "tennessee",
+  "name": "Tennessee",
+  "kind": "us-state",
+  "code": "TN",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "You can record a call you take part in without asking the others. Tennessee's wiretap law only forbids it when the purpose is a crime or a civil wrong.",
+  "phoneCalls": "Tennessee Code section 39-13-601 bans intercepting calls and other electronic communications. Subsection (b)(5) allows it when you are a party to the call or one party agreed in advance, unless the purpose is a crime or a civil wrong under Tennessee law. Cellphone calls also need only one party's consent (section 39-13-604).",
+  "business": "Tennessee sets no notice rule for a participant who records; for callers in all-party states, announce the recording. A 2024 amendment says the wiretap law does not stop a business from choosing vendors and sharing communications with them in the normal course of business. The Tennessee Information Protection Act (since July 2025) covers businesses with over $25 million in revenue and data on 175,000 Tennessee consumers.",
+  "disclosure": "As a participant, your own consent is enough. Tennessee requires no beep or announcement. For a call you are not part of, one participant must agree before the recording starts.",
+  "penalties": "Illegal interception is a Class D felony: 2-12 years in prison and a fine up to $5,000. Since May 2024 the state wiretap law gives no right to sue, but federal law does (18 U.S.C. 2520).",
+  "statuteRef": "Tenn. Code Ann. 39-13-601",
+  "notes": [
+    "Public Chapter 1045 of 2024 repealed the state civil damages section (39-13-603) from 28 May 2024 and added the business vendor clause. Older guides still describe the repealed section.",
+    "In-person conversations follow the same one-party rule where the speaker expects privacy. Talk in open public places can be recorded."
+  ],
+  "sources": [
+    {
+      "title": "Tennessee Public Chapter No. 1045 (2024), Tennessee Secretary of State",
+      "url": "https://publications.tnsosfiles.com/acts/113/pub/pc1045.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "SB 2221 / HB 1658 bill history, 113th General Assembly (Tennessee General Assembly)",
+      "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB2221&ga=113",
+      "kind": "statute"
+    },
+    {
+      "title": "Tenn. Code Ann. 39-13-601, FindLaw copy current to January 2024",
+      "url": "https://codes.findlaw.com/tn/title-39-criminal-offenses/tn-code-sect-39-13-601/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Tennessee recording guide (2020, predates the 2024 repeal)",
+      "url": "https://www.rcfp.org/reporters-recording-guide/tennessee/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Tennessee data privacy laws (RecordingLaw, reviewed August 2026)",
+      "url": "https://www.recordinglaw.com/us-laws/data-privacy-laws/tennessee-data-privacy-laws/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

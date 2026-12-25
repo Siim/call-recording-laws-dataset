@@ -1,0 +1,49 @@
+{
+  "slug": "denmark",
+  "name": "Denmark",
+  "kind": "country",
+  "code": "DK",
+  "region": "eu",
+  "phoneConsent": "one-party",
+  "summary": "You may record a call you take part in without the other person's consent. The Criminal Code only bans secretly recording conversations between others. A business must announce the recording and often needs the caller's active consent, such as a keypress.",
+  "phoneCalls": "Section 263 of the Criminal Code (straffeloven) punishes secretly listening to or recording, with a device, private statements, phone calls or other conversations between others, or closed meetings that you do not take part in. The Danish Data Protection Agency reads this as: you may only record conversations you take part in. A recording that breaks the Criminal Code cannot be lawful under data protection rules either.",
+  "business": "Datatilsynet's 2024 guidance: to document what was said, a business may record without consent only if notes or follow-up emails cannot realistically do the job; otherwise it needs active consent. For training and quality, use consent or let callers opt out first. Announce the recording and purpose, link to a page with details, delete after about 3 months unless needed, and give people access.",
+  "disclosure": "Consent must be an active, clear act, such as pressing a key. Silence or simply staying on the line is not consent. Without consent, tell callers before recording why the call is recorded and where to read more, including their right to object.",
+  "penalties": "Secretly recording other people's conversations: a fine or up to 6 months in prison, rising to 6 years in aggravated cases such as business espionage. GDPR fines go up to EUR 20 million or 4% of turnover.",
+  "statuteRef": "Straffeloven 263",
+  "openers": [
+    {
+      "lang": "da",
+      "language": "Danish",
+      "text": "Inden vi går i gang: Jeg optager mine samtaler, så jeg kan tage præcise noter. Er det i orden?"
+    }
+  ],
+  "notes": [
+    "Datatilsynet's call recording guidance dates from April 2024. Its small-business FAQ is stricter: to record calls between staff and customers for training, ask the customer for consent.",
+    "The exemption for purely personal use covers your own private recordings, but sharing or using them later may fall outside it and need a legal basis."
+  ],
+  "sources": [
+    {
+      "title": "Datatilsynet: Optagelser og tv-overvågning",
+      "url": "https://www.datatilsynet.dk/regler-og-vejledning/optagelser-og-tv-overvaagning",
+      "kind": "regulator"
+    },
+    {
+      "title": "Datatilsynet: Optagelse af telefonsamtaler, vejledning (April 2024)",
+      "url": "https://www.datatilsynet.dk/Media/638477264404280979/Optagelse%20af%20telefonsamtaler.pdf",
+      "kind": "regulator"
+    },
+    {
+      "title": "Datatilsynet: FAQ for small businesses",
+      "url": "https://www.datatilsynet.dk/regler-og-vejledning/gdpr-univers-for-smaa-virksomheder/faq",
+      "kind": "regulator"
+    },
+    {
+      "title": "Straffeloven (LBK nr 1294 af 7. november 2025), section 263, Retsinformation",
+      "url": "https://www.retsinformation.dk/eli/lta/2025/1294",
+      "kind": "statute"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

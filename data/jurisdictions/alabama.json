@@ -1,0 +1,48 @@
+{
+  "slug": "alabama",
+  "name": "Alabama",
+  "kind": "us-state",
+  "code": "AL",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "One person on the call can record it, and that can be you. Alabama's eavesdropping law only bans recording a private conversation when no participant has agreed.",
+  "phoneCalls": "Alabama's criminal eavesdropping law (Code of Alabama 13A-11-30 and 13A-11-31) bans using any device to overhear or record a private communication without the consent of at least one person taking part. A participant who records gives that consent, so no one else needs to know. Federal law (18 U.S.C. 2511) follows the same one-party rule.",
+  "business": "Alabama's recording law does not require a beep or announcement when you or your staff take part in the call. To record calls the business is not on, get one participant's agreement first. If the other person is in an all-party state such as California, that state's stricter rule can apply, so announce the recording on those calls.",
+  "disclosure": "Your own consent as a participant is enough. Alabama law needs no announcement, beep or written form. When you record calls you are not on, get a participant's agreement in advance.",
+  "penalties": "Criminal eavesdropping is a Class A misdemeanor: up to 1 year in jail and a fine up to $6,000. Installing an eavesdropping device on private premises is a felony (1-10 years). People recorded unlawfully can also sue under federal law.",
+  "statuteRef": "Ala. Code 13A-11-30 and 13A-11-31",
+  "notes": [
+    "If the other person is in an all-party state such as California, that state's law can apply to your call (Kearney v. Salomon Smith Barney, California Supreme Court, 2006).",
+    "Conversations in public places, where no one can expect privacy, fall outside the eavesdropping law.",
+    "Alabama's wiretap act (Code 20-2B-12, made permanent in 2025) lets people sue over unlawful call interception, but exempts a participant who records unless the aim is a crime, a civil wrong or another injurious act."
+  ],
+  "sources": [
+    {
+      "title": "Alabama Legislature: HB137 (2025), amending the Agent Billy Clardy III Act, Code of Alabama 20-2B-12",
+      "url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2025RS/HB137-enr.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "18 U.S.C. 2511, federal Wiretap Act (US Code on govinfo.gov)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partI-chap119-sec2511.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Code of Alabama 13A-11-30, Definitions (FindLaw)",
+      "url": "https://codes.findlaw.com/al/title-13a-criminal-code/al-code-sect-13a-11-30/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Alabama recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/alabama/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Wikipedia: Telephone call recording laws",
+      "url": "https://en.wikipedia.org/wiki/Telephone_call_recording_laws",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

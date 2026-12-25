@@ -1,0 +1,54 @@
+{
+  "slug": "portugal",
+  "name": "Portugal",
+  "kind": "country",
+  "code": "PT",
+  "region": "eu",
+  "phoneConsent": "all-party",
+  "summary": "Everyone on the call must agree before you record it. Portugal's Criminal Code makes it a crime to record someone's words without consent, even words spoken to you.",
+  "phoneCalls": "Criminal Code article 199 punishes recording, without consent, words spoken by another person that are not meant for the public, even if they are addressed to you, and using such recordings. The electronic communications privacy law (Lei 41/2004, article 4) allows business recordings that prove a transaction only if the person was informed and gave consent.",
+  "business": "Tell the caller at the start, explain the purpose and get their consent. The CNPD limits how long recordings are kept: proof of distance contracts up to 24 months plus legal time limits, and anti-money-laundering records 7 years. The GDPR also requires a full privacy notice and use only for the stated purpose.",
+  "disclosure": "Notice alone is not enough: the other person must agree. Ask at the start and keep their clear yes on the recording as proof. If they refuse, continue without recording.",
+  "penalties": "Recording or using someone's words without consent: up to 1 year in prison or a fine of up to 240 daily rates (Criminal Code 199), normally prosecuted only on complaint. GDPR fines: up to €20 million or 4% of turnover.",
+  "statuteRef": "Código Penal art. 199; Lei 41/2004 art. 4",
+  "openers": [
+    {
+      "lang": "pt",
+      "language": "Portuguese",
+      "text": "Antes de começarmos: gravo as minhas chamadas para poder tomar notas precisas. Está de acordo?"
+    }
+  ],
+  "notes": [
+    "CNPD Deliberation 1039/2017 replaced the old 90-day limit for recordings that prove commercial transactions with longer periods tied to the type of contract.",
+    "Courts have found no crime, and admitted the recording as evidence, when a recording made without consent was the only proof of a crime against the person recording. They weigh this case by case."
+  ],
+  "sources": [
+    {
+      "title": "Código Penal, artigo 199.º (Diário da República, consolidated text)",
+      "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34437675-49701175",
+      "kind": "statute"
+    },
+    {
+      "title": "Lei n.º 41/2004, artigo 4.º (consolidated text, ANACOM)",
+      "url": "https://www.anacom.pt/render.jsp?contentId=944401&languageId=0",
+      "kind": "statute"
+    },
+    {
+      "title": "Tribunal da Relação de Évora, Proc. 598/21.0GDPTM.E1 (11 February 2025), on recording without consent",
+      "url": "https://www.dgsi.pt/jtre.nsf/134973db04f39bf2802579bf005f080b/01b2d0971ef01c4580258c3b005cdc9d?OpenDocument",
+      "kind": "court"
+    },
+    {
+      "title": "CNPD Deliberação n.º 1039/2017 (call recording, revising Deliberação n.º 629/2010)",
+      "url": "https://www.cnpd.pt/umbraco/surface/cnpdDecision/download/108818",
+      "kind": "regulator"
+    },
+    {
+      "title": "GDPR Article 83 (administrative fines)",
+      "url": "https://gdpr-info.eu/art-83-gdpr/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

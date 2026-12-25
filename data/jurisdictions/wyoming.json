@@ -1,0 +1,47 @@
+{
+  "slug": "wyoming",
+  "name": "Wyoming",
+  "kind": "us-state",
+  "code": "WY",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "You can record a call you take part in without asking the others. Wyoming's interception law only forbids it when the purpose is a crime or a civil wrong.",
+  "phoneCalls": "Wyoming Statutes section 7-3-702 bans intercepting calls and other electronic communications. Subsection (b)(iv) allows it when you are a party to the communication or one party gave prior consent, unless the purpose is a crime or a civil wrong. Federal law (18 U.S.C. 2511) sets the same one-party rule.",
+  "business": "Wyoming sets no notice rule for a participant who records, and it has no general consumer privacy law. If the other person may be in an all-party state such as California or Washington, announce the recording and get consent. If recordings holding sensitive personal data leak, Wyoming's breach notice law (section 40-12-502) may apply.",
+  "disclosure": "As a participant, your own consent is enough. Wyoming requires no beep or announcement. For a call you are not part of, one participant must give prior consent.",
+  "penalties": "Felony: up to 5 years in prison, a fine up to $1,000, or both (less for some radio and cordless intercepts). Victims can sue for actual damages of at least $1,000 a day, plus punitive damages and fees.",
+  "statuteRef": "Wyo. Stat. 7-3-702",
+  "notes": [
+    "In-person conversations follow the same rule where the speaker reasonably expects privacy. Talk in open public places can be recorded.",
+    "The interception law dates from 2001. The current official text matches it, and no change was found for 2023 to 2026."
+  ],
+  "sources": [
+    {
+      "title": "Wyoming Statutes Title 7, sections 7-3-701 to 7-3-712 (Wyoming Legislature)",
+      "url": "https://wyoleg.gov/statutes/compress/title07.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "2001 enrolled act SF0062, communication interception (Wyoming Legislature)",
+      "url": "https://wyoleg.gov/2001/Enroll/SF0062.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "18 U.S.C. 2511, federal Wiretap Act (govinfo)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partI-chap119-sec2511.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Wyoming recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/wyoming/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Wyoming data privacy laws (RecordingLaw, reviewed August 2026)",
+      "url": "https://www.recordinglaw.com/us-laws/data-privacy-laws/wyoming-data-privacy-laws/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

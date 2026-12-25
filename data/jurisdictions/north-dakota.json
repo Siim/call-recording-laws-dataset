@@ -1,0 +1,47 @@
+{
+  "slug": "north-dakota",
+  "name": "North Dakota",
+  "kind": "us-state",
+  "code": "ND",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "One-party consent: you may record a call you take part in without telling the others. North Dakota's eavesdropping law gives a defense to any party to the call, unless the purpose is a crime or other unlawful harm.",
+  "phoneCalls": "North Dakota's eavesdropping law (N.D.C.C. 12.1-15-02) makes intentionally intercepting a wire or oral communication a class C felony. It is a defense that you were a party to the communication, or one party gave prior consent, and the purpose was not a crime or other unlawful harm. The statute covers wire calls; federal law (18 U.S.C. 2511(2)(d)) is one-party for other calls too.",
+  "business": "North Dakota law requires no announcement, but announce on calls with people in all-party states. North Dakota has no general consumer privacy law as of 2026; a 2025 bill did not advance. Its breach notice law (chapter 51-30) applies if certain personal data is exposed, with notice to the Attorney General when over 250 people are affected.",
+  "disclosure": "Your own consent as a party is enough; no beep or announcement is required. Oral conversations are protected only when the speaker expects privacy and the circumstances justify it, so open talk in public can be recorded.",
+  "penalties": "A class C felony: up to 5 years in prison, a $10,000 fine, or both. Secretly loitering to overhear and repeat talk to vex or injure others is a class A misdemeanor. The statute creates no right to sue.",
+  "statuteRef": "N.D.C.C. 12.1-15-02",
+  "notes": [
+    "Calling someone in an all-party state such as California? Their law may apply. California's Supreme Court applied its all-party rule to calls a broker recorded in Georgia (Kearney v. Salomon Smith Barney, 2006).",
+    "The state statute covers wire calls and oral conversations; mobile and internet calls may fall outside it. No court has settled this, and federal one-party law applies either way."
+  ],
+  "sources": [
+    {
+      "title": "North Dakota Century Code chapter 12.1-15, Interception of communications",
+      "url": "https://www.ndlegis.gov/cencode/t12-1c15.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: North Dakota recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/north-dakota/",
+      "kind": "secondary"
+    },
+    {
+      "title": "North Dakota Century Code chapter 12.1-32, Penalties and sentencing (12.1-32-01)",
+      "url": "https://www.ndlegis.gov/cencode/t12-1c32.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "RecordingLaw.com: North Dakota data privacy laws",
+      "url": "https://www.recordinglaw.com/us-laws/data-privacy-laws/north-dakota-data-privacy-laws/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Kearney v. Salomon Smith Barney, California Supreme Court (2006)",
+      "url": "https://caselaw.findlaw.com/court/ca-supreme-court/1099204.html",
+      "kind": "court"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

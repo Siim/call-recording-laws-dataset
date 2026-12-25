@@ -1,0 +1,47 @@
+{
+  "slug": "utah",
+  "name": "Utah",
+  "kind": "us-state",
+  "code": "UT",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "You can record a call you take part in without asking the others. Utah's Interception of Communications Act only forbids it when the purpose is a crime or a civil wrong.",
+  "phoneCalls": "Utah Code section 77-23a-4 makes intercepting calls and other electronic communications a crime. Subsection (7)(b) allows it when you are a party to the call or one party gave prior consent, unless the purpose is a crime or a civil wrong under state or federal law. Federal law (18 U.S.C. 2511) sets the same one-party rule.",
+  "business": "Utah sets no notice rule for a participant who records. The Utah Consumer Privacy Act (since 31 December 2023) applies only to businesses with at least $25 million in annual revenue that also handle data on 100,000 Utah consumers, or 25,000 if over half their revenue comes from selling data. For callers in all-party states such as California or Washington, announce the recording.",
+  "disclosure": "As a participant, your own consent is enough, and Utah requires no beep. In a 2023 jail-call case (State v. Wood), the Utah Supreme Court held that using a phone after clear warnings that calls may be recorded is implied consent.",
+  "penalties": "Usually a third-degree felony (up to 5 years in prison). Victims can sue for the greatest of actual damages plus profits, $100 a day or $10,000, plus punitive damages and legal fees (Utah Code 77-23a-11).",
+  "statuteRef": "Utah Code 77-23a-4",
+  "notes": [
+    "A 2018 bill (HB 330) would have required everyone's consent. Lawmakers dropped it after public opposition, so Utah remains one-party.",
+    "In-person conversations follow the same rule where the speaker expects privacy. Hiding a camera or sound recorder where people expect privacy is a separate misdemeanor (Utah Code 76-9-402)."
+  ],
+  "sources": [
+    {
+      "title": "Utah Code 77-23a-4, Offenses, criminal and civil, lawful interception (Utah Legislature)",
+      "url": "https://le.utah.gov/xcode/Title77/Chapter23A/C77-23a-S4_1800010118000101.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "State v. Wood, 2023 UT 15, Utah Supreme Court (FindLaw copy)",
+      "url": "https://caselaw.findlaw.com/court/ut-supreme-court/114512014.html",
+      "kind": "court"
+    },
+    {
+      "title": "Utah Code 77-23a-4, FindLaw copy current to January 2025",
+      "url": "https://codes.findlaw.com/ut/title-77-utah-code-of-criminal-procedure/ut-code-sect-77-23a-4/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Utah recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/utah/",
+      "kind": "secondary"
+    },
+    {
+      "title": "What is the Utah Consumer Privacy Act? (RecordingLaw, reviewed August 2026)",
+      "url": "https://www.recordinglaw.com/us-laws/data-privacy-laws/utah-data-privacy-laws/what-is-ucpa/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

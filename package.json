@@ -1,0 +1,8 @@
+{
+  "name": "call-recording-laws-dataset",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "CC-BY-4.0",
+  "scripts": { "build": "node scripts/build.ts", "check": "node scripts/build.ts --check" }
+}

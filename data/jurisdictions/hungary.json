@@ -1,0 +1,54 @@
+{
+  "slug": "hungary",
+  "name": "Hungary",
+  "kind": "country",
+  "code": "HU",
+  "region": "eu",
+  "phoneConsent": "all-party",
+  "summary": "Everyone on the call must agree before you record it. Hungary's Civil Code says that making or using a voice recording of a person needs that person's consent.",
+  "phoneCalls": "Under the Civil Code (Act V of 2013, section 2:48), both making and using a voice recording of a person need their consent. This covers calls you take part in. The Criminal Code offence of illicit data acquisition (section 422) targets people who secretly intercept other people's communications, and courts have not treated recording your own conversation as that crime.",
+  "business": "GDPR applies, enforced by the data protection authority NAIH. Tell callers at the very start of each call that it is recorded, why, how long you keep it and how to get a copy. A notice only in your terms or on your website is not enough. Public service providers and other businesses named by law must record customer service calls and keep them 5 years (Consumer Protection Act 17/B).",
+  "disclosure": "Announce the recording when the call begins, before the conversation starts. The NAIH says this notice must let the other person decide whether to agree. A customer may record a call with a company too, and should also say so at the start.",
+  "penalties": "The NAIH fines businesses, for example HUF 1 million in 2024 against a telecoms provider over call-recording notices. The recorded person can sue for breach of personality rights. Secretly intercepting other people's calls carries up to 3 years in prison.",
+  "statuteRef": "Ptk. 2:48; Btk. 422",
+  "openers": [
+    {
+      "lang": "hu",
+      "language": "Hungarian",
+      "text": "Mielőtt belekezdenénk: a hívásaimat rögzítem, hogy pontos jegyzeteket készíthessek. Hozzájárul ehhez?"
+    }
+  ],
+  "notes": [
+    "Courts add a test the statute lacks: a secret recording breaches personality rights only if it is abusive. Recording to prove a wrong done to you, with no other proof, is not abusive. For routine recording, ask first.",
+    "Much of the NAIH's written guidance on recordings dates from 2016, before GDPR, but its 2024 decision confirms that the notice must come at the start of each call."
+  ],
+  "sources": [
+    {
+      "title": "NAIH: information note on making and using audio recordings (2016)",
+      "url": "https://naih.hu/files/2016_05_09_tajekoztato_hangfelvetelekrol.pdf",
+      "kind": "regulator"
+    },
+    {
+      "title": "NAIH: recommendation on audio recordings and the right to a copy (NAIH-2016-4718-V)",
+      "url": "https://naih.hu/files/ajanlas_hangfelvetel_NAIH-2016-4718-V.pdf",
+      "kind": "regulator"
+    },
+    {
+      "title": "NAIH decision NAIH-9562-1/2024 on recording customer service calls",
+      "url": "https://naih.hu/hatarozatok-vegzesek?download=1131%3Ahangrogzites-telefonos-ugyfelszolgalaton",
+      "kind": "regulator"
+    },
+    {
+      "title": "Jogászvilág: may a private conversation be recorded secretly?",
+      "url": "https://jogaszvilag.hu/szakma/rogzitheto-titkosan-a-maganbeszelgetes/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Jogászvilág: use of secret recordings as evidence",
+      "url": "https://jogaszvilag.hu/szakma/a-titkos-felvetelek-felhasznalhatosaga/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

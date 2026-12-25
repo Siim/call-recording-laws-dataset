@@ -1,0 +1,54 @@
+{
+  "slug": "lithuania",
+  "name": "Lithuania",
+  "kind": "country",
+  "code": "LT",
+  "region": "eu",
+  "phoneConsent": "all-party",
+  "summary": "Get the other person's agreement before you record a call. Lithuania's Electronic Communications Law bans recording calls without the users' consent. A business may record calls that document a deal after announcing the recording and its purpose.",
+  "phoneCalls": "Article 73 of the Law on Electronic Communications bans listening to or recording the content of calls without the consent of the actual users, and does not exempt the people on the call. The Criminal Code (Article 166) punishes unlawfully recording or listening to conversations over electronic networks. In 2015 a data protection inspector said people may record their own calls for personal use, so the law is unclear.",
+  "business": "The law lets a business record calls that prove a transaction or other business dealing with legal effect, if it first tells the caller about the recording and its purpose. Keep such recordings only while the deal can be challenged. For other purposes, such as notes, get consent. The GDPR also applies: legal basis, clear purpose, privacy notice, right to object.",
+  "disclosure": "Announce the recording and its purpose before it starts, every time. For anything other than documenting a deal, ask for consent and get a clear yes: under the GDPR, silence or simply staying on the line is not consent.",
+  "penalties": "Unlawfully recording or listening to conversations over electronic networks: community service, a fine, restriction of liberty, arrest or up to 2 years in prison. Companies can be liable. GDPR fines go up to EUR 20 million or 4% of turnover.",
+  "statuteRef": "Elektroninių ryšių įstatymas 73, Baudžiamasis kodeksas 166",
+  "openers": [
+    {
+      "lang": "lt",
+      "language": "Lithuanian",
+      "text": "Prieš pradedant: aš įrašau savo pokalbius, kad mano užrašai būtų tikslūs. Ar jums tai tinka?"
+    }
+  ],
+  "notes": [
+    "Article 73 has no exception for people on the call, and its business exception assumes a company's recordings are covered. A data protection inspector said in 2015 private people may record for personal use. This page follows the stricter reading.",
+    "Courts weigh secretly made recordings case by case: lack of consent alone does not make a recording inadmissible as evidence in a civil case."
+  ],
+  "sources": [
+    {
+      "title": "Law on Electronic Communications No IX-2135, consolidated English text (Article 73), e-seimas",
+      "url": "https://e-seimas.lrs.lt/rs/legalact/TAD/7d4338f0d89c11ef8658d66412ddcc51/",
+      "kind": "statute"
+    },
+    {
+      "title": "Law No XIV-635 setting out the Law on Electronic Communications in new wording (Article 73, in Lithuanian), e-seimas",
+      "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/dc19b7c046e911eca8a1caec3ec4b244",
+      "kind": "statute"
+    },
+    {
+      "title": "Criminal Code Article 166, violation of the inviolability of correspondence (LR Valstybė)",
+      "url": "https://www.lrvalstybe.lt/istatymai/straipsnis/166-straipsnis-asmens-susizinojimo-nelieciamumo-pazeidimas",
+      "kind": "secondary"
+    },
+    {
+      "title": "LRT: Ar galima įrašinėti asmeninius pokalbius? (VDAI inspector, 2015)",
+      "url": "https://www.lrt.lt/naujienos/tavo-lrt/37/90806/klausiate-atsakome-ar-galima-irasineti-asmeninius-pokalbius",
+      "kind": "secondary"
+    },
+    {
+      "title": "VU Teisės klinika: secretly made audio recordings as evidence in civil cases",
+      "url": "https://teisesklinika.lt/ar-slaptai-padarytas-garso-irasas-yra-leistinas-irodymas-civiliniame-procese/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

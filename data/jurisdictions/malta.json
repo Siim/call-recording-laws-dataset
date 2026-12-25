@@ -1,0 +1,59 @@
+{
+  "slug": "malta",
+  "name": "Malta",
+  "kind": "country",
+  "code": "MT",
+  "region": "eu",
+  "phoneConsent": "one-party",
+  "summary": "You may record a call you take part in without the other person's consent. Maltese law bans interception only by people who are not on the call, but a business that records calls must tell callers under the GDPR.",
+  "phoneCalls": "Regulation 4 of the Processing of Personal Data (Electronic Communications Sector) Regulations (S.L. 586.01) forbids anyone other than the user to listen to, tap, store or otherwise intercept communications without the user's consent. A participant is a user, so recording your own call is not caught. The Criminal Code has no general offence of recording a conversation you take part in.",
+  "business": "A business that records calls must follow the GDPR: tell callers at the start that the call is recorded and why, have a lawful basis, and keep recordings only as long as needed. Regulation 4(2) leaves room for authorised recording in lawful business practice to prove a transaction. In 2022 the IDPC reprimanded an organisation for not telling a caller the call was recorded.",
+  "disclosure": "Start the call with an announcement that it is recorded and why. That covers the first step of the GDPR notice duty. Give the full privacy notice (retention period, rights, contact details) by email or a link.",
+  "penalties": "Breaching the electronic communications regulations: administrative fine up to €23,293.73 per violation, plus €2,329.37 for each day it continues. GDPR breaches: fines up to €20 million or 4% of worldwide turnover.",
+  "statuteRef": "S.L. 586.01 reg. 4; GDPR Art. 13",
+  "openers": [
+    {
+      "lang": "mt",
+      "language": "Maltese",
+      "text": "Qabel ma nibdew: nirrekordja t-telefonati tiegħi biex inżomm noti preċiżi. Taqbel li nagħmel dan?"
+    },
+    {
+      "lang": "en",
+      "language": "English",
+      "text": "Before we start: I record my calls so I can keep accurate notes. Is that OK with you?"
+    }
+  ],
+  "notes": [
+    "No Maltese statute or court ruling found deals directly with a participant recording a call. The one-party reading rests on the wording of regulation 4 and the absence of a Criminal Code offence.",
+    "The practical risk for a business is data protection, not criminal law: in the 2022 IDPC case, recording without telling the caller broke Article 13 of the GDPR."
+  ],
+  "sources": [
+    {
+      "title": "Processing of Personal Data (Electronic Communications Sector) Regulations, S.L. 586.01",
+      "url": "https://legislation.mt/eli/sl/586.1/eng",
+      "kind": "statute"
+    },
+    {
+      "title": "Criminal Code, Chapter 9 of the Laws of Malta",
+      "url": "https://legislation.mt/eli/cap/9/eng/pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "Information and Data Protection Commissioner: decisions (2022 reprimand for an unannounced call recording)",
+      "url": "https://idpc.org.mt/decisions/",
+      "kind": "regulator"
+    },
+    {
+      "title": "GDPR Article 13 (information to be provided)",
+      "url": "https://gdpr-info.eu/art-13-gdpr/",
+      "kind": "secondary"
+    },
+    {
+      "title": "GDPR Article 83 (administrative fines)",
+      "url": "https://gdpr-info.eu/art-83-gdpr/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

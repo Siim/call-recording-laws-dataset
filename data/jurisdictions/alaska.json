@@ -1,0 +1,47 @@
+{
+  "slug": "alaska",
+  "name": "Alaska",
+  "kind": "us-state",
+  "code": "AK",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "One person on the call can record it, and that can be you. Alaska's eavesdropping law only stops outsiders from recording without a participant's consent.",
+  "phoneCalls": "Section 42.20.310 of the Alaska Statutes forbids using an eavesdropping device to hear or record a conversation without the consent of a party to it. The Alaska Supreme Court held in Palmer v. State (1979) that the law targets third parties, not participants. So you may record your own calls without telling the other side. Federal law (18 U.S.C. 2511) also allows this.",
+  "business": "Alaska's recording law does not require a beep or announcement when you or your staff take part in the call. To record calls the business is not on, get one participant's agreement first. If the other person is in an all-party state such as California, that state's stricter rule can apply, so announce the recording on those calls.",
+  "disclosure": "Your own consent as a participant is enough, and no announcement is required. A recording made to commit a crime or a civil wrong loses this protection. For calls with people in all-party states, say at the start that you record.",
+  "penalties": "Breaking the eavesdropping law, or sharing what was unlawfully recorded, is a class A misdemeanor: up to 1 year in jail and a fine up to $25,000. The statute gives no civil claim, but federal law does.",
+  "statuteRef": "Alaska Stat. 42.20.310",
+  "notes": [
+    "A 2025 bill from the Governor (Senate Bill 85) would require all parties to agree. It stalled in committee and had not passed by mid-2026.",
+    "If the other person is in an all-party state such as California, that state's law can apply to your call (Kearney v. Salomon Smith Barney, California Supreme Court, 2006)."
+  ],
+  "sources": [
+    {
+      "title": "Alaska Legislature: Senate Bill 85 (2025), text showing current AS 42.20.310",
+      "url": "https://www.akleg.gov/basis/Bill/Plaintext/34?Hsid=SB0085A",
+      "kind": "statute"
+    },
+    {
+      "title": "18 U.S.C. 2511, federal Wiretap Act (US Code on govinfo.gov)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partI-chap119-sec2511.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Alaska recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/alaska/",
+      "kind": "secondary"
+    },
+    {
+      "title": "RecordingLaw.com: Alaska recording laws (reviewed August 2026)",
+      "url": "https://www.recordinglaw.com/united-states-recording-laws/one-party-consent-states/alaska-recording-laws/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Wikipedia: Telephone call recording laws",
+      "url": "https://en.wikipedia.org/wiki/Telephone_call_recording_laws",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

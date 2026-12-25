@@ -1,0 +1,60 @@
+{
+  "slug": "switzerland",
+  "name": "Switzerland",
+  "kind": "country",
+  "code": "CH",
+  "region": "europe",
+  "phoneConsent": "all-party",
+  "summary": "Everyone in the conversation must agree before you record it. Swiss criminal law punishes a participant who records a non-public conversation without the other participants' consent.",
+  "phoneCalls": "Article 179ter of the Criminal Code punishes anyone who takes part in a non-public conversation, by phone or face to face, and records it without the other participants' consent. Keeping, using or sharing such a recording is also punished. Article 179quinquies exempts phone calls with emergency, rescue and security services, and business calls about orders, contracts, bookings and similar transactions.",
+  "business": "The Data Protection Act (DSG) applies too. Outside the narrow exemption, get consent before recording starts: say that you record and why, so people can refuse. Recordings made under the exemption may only serve as evidence. Recording for training or to monitor sales staff needs prior notice. Unlawful recordings can lead to claims for deletion, damages and compensation for moral harm.",
+  "disclosure": "Consent must be informed and given before the recording starts, so say clearly that you record and why. The regulator (FDPIC) does not say whether staying on the line after an announcement counts as consent. A clear yes is the safe choice.",
+  "penalties": "Article 179ter: up to 1 year in prison or a monetary penalty, prosecuted only on complaint. Recording other people's conversation (Article 179bis): up to 3 years. Civil claims under the DSG.",
+  "statuteRef": "StGB Art. 179ter and 179quinquies",
+  "openers": [
+    {
+      "lang": "de",
+      "language": "German",
+      "text": "Bevor wir beginnen: Ich zeichne meine Gespräche auf, damit ich genaue Notizen machen kann. Sind Sie damit einverstanden?"
+    },
+    {
+      "lang": "fr",
+      "language": "French",
+      "text": "Avant de commencer : j'enregistre mes appels afin de pouvoir prendre des notes précises. Êtes-vous d'accord ?"
+    },
+    {
+      "lang": "it",
+      "language": "Italian",
+      "text": "Prima di iniziare: registro le mie chiamate per poter prendere appunti precisi. Le va bene?"
+    }
+  ],
+  "notes": [
+    "The business exemption covers high-volume transactions under time pressure, such as order and booking hotlines. Complaints and longer contract negotiations are not covered, so callers must be told (FDPIC).",
+    "Sharing a recording made under the business exemption with third parties is still a crime.",
+    "Since 2020 the Federal Supreme Court treats a phone call with a police officer as non-public, so official calls are protected too (BGer 6B_943/2019)."
+  ],
+  "sources": [
+    {
+      "title": "Swiss Criminal Code (SR 311.0), Fedlex",
+      "url": "https://www.fedlex.admin.ch/eli/cc/54/757_781_799/de",
+      "kind": "statute"
+    },
+    {
+      "title": "FDPIC (EDÖB): Aufzeichnung von Gesprächen",
+      "url": "https://www.edoeb.admin.ch/de/aufzeichnung-von-gespraechen",
+      "kind": "regulator"
+    },
+    {
+      "title": "droit-bilingue.ch: Art. 179ter StGB in English and German",
+      "url": "https://www.droit-bilingue.ch/en-de/3/31/311.0-179ter-221.html",
+      "kind": "secondary"
+    },
+    {
+      "title": "LAW.CH: Federal Supreme Court widens the meaning of a non-public conversation (2020)",
+      "url": "https://law.ch/lawnews/2020/03/unbefugtes-aufnehmen-von-gespraechen-erweiterte-auslegung-des-begriffs-des-nichtoeffentlichen-gespraechs/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

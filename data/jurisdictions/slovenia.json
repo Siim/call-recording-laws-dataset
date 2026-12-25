@@ -1,0 +1,55 @@
+{
+  "slug": "slovenia",
+  "name": "Slovenia",
+  "kind": "country",
+  "code": "SI",
+  "region": "eu",
+  "phoneConsent": "all-party",
+  "summary": "Everyone on the call must agree before you record it. Slovenia's Electronic Communications Act bans recording calls without the participants' prior consent, and a business must announce the recording, its purpose and retention in advance.",
+  "phoneCalls": "The Electronic Communications Act (ZEKom-2, Article 214) bans recording and storing communications without the participants' prior consent. This also applies to users taking part in the call, when the others would not expect a recording. The Criminal Code (KZ-1, Article 137) punishes eavesdropping on talks not meant for you, and recording a confidential statement made to you without consent and with intent to misuse it.",
+  "business": "A business may record calls as lawful business practice, to keep evidence of a transaction or other business communication, if callers are told in advance about the recording, its purpose and retention. Delete recordings once the deal can no longer be legally challenged. The Information Commissioner reads this narrowly: no general recording of every call, and not only for training or quality. GDPR also applies.",
+  "disclosure": "Give the notice in the same medium and form as the call, so on a phone call it must be spoken, for example a recorded message. It must cover the recording, its purpose and how long it is kept. For a private recording, ask for consent before you start.",
+  "penalties": "Under KZ-1 Article 137: a fine or up to 1 year in prison, or 3 months to 5 years for an official abusing office. The telecoms regulator AKOS, not the data protection authority, enforces the ZEKom-2 recording rules.",
+  "statuteRef": "ZEKom-2 Article 214; KZ-1 Article 137",
+  "openers": [
+    {
+      "lang": "sl",
+      "language": "Slovenian",
+      "text": "Preden začneva: svoje klice snemam, da imam natančne zapiske. Ali se s tem strinjate?"
+    }
+  ],
+  "notes": [
+    "The crime needs intent to misuse a confidential statement. A secret recording for your own notes mainly breaches ZEKom-2 and privacy rights, which can still lead to damages claims.",
+    "ZEKom-2 replaced ZEKom-1 in November 2022 and kept the old Article 147 recording rules as Article 214. The 2025 amendment to ZEKom-2 (ZInfV-1) did not change Article 214.",
+    "In-person recording falls outside ZEKom-2. It is a crime only with intent to misuse, but the Information Commissioner warns it can still breach constitutional privacy and lead to criminal or damages liability."
+  ],
+  "sources": [
+    {
+      "title": "Zakon o elektronskih komunikacijah (ZEKom-2), PISRS",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO8611",
+      "kind": "statute"
+    },
+    {
+      "title": "Information Commissioner: opinion on recording telephone calls under ZEKom-2 (30 August 2024)",
+      "url": "https://www.ip-rs.si/mnenja-zvop-2/snemanje-telefonskih-klicev-1726567406",
+      "kind": "regulator"
+    },
+    {
+      "title": "Information Commissioner: opinion on recording telephone calls (22 May 2019)",
+      "url": "https://www.ip-rs.si/mnenja-gdpr/6048a38d35380",
+      "kind": "regulator"
+    },
+    {
+      "title": "Information Commissioner: opinion on recording a conversation (3 May 2021)",
+      "url": "https://www.ip-rs.si/mnenja-gdpr/snemanje-pogovora",
+      "kind": "regulator"
+    },
+    {
+      "title": "Kazenski zakonik (KZ-1), Article 137, consolidated text",
+      "url": "https://zakonodaja.com/zakon/kz-1/137-clen-neupraviceno-prisluskovanje-in-zvocno-snemanje",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

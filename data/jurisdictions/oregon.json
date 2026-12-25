@@ -1,0 +1,50 @@
+{
+  "slug": "oregon",
+  "name": "Oregon",
+  "kind": "us-state",
+  "code": "OR",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "inPersonConsent": "all-party",
+  "summary": "One-party consent for phone calls: you may record a call you take part in. In-person and video-call conversations are different: everyone must be told beforehand that they are being recorded.",
+  "phoneCalls": "Oregon's law on obtaining the contents of communications (ORS 165.540(1)(a)) bans recording a telecommunication you are not part of unless at least one participant consents, so you may record your own phone calls. Since 2022, video calls count as conversations instead: all participants must be specifically informed, unless everyone knew or should have known it was being recorded.",
+  "inPerson": "ORS 165.540(1)(c) bans recording a conversation unless all participants are specifically informed that it is being recorded. This is notice, not consent: nobody has to agree. Exceptions cover open recording at public events and classes, meetings where everyone knew or should have known, and open recording of on-duty police.",
+  "business": "Phone calls need no announcement under Oregon law, but announce on video calls, in meetings and on calls with all-party states. The Oregon Consumer Privacy Act (since July 1, 2024) covers businesses handling personal data of 100,000 consumers, or 25,000 if over 25% of revenue comes from selling data. The Attorney General enforces it; the cure period ended January 1, 2026.",
+  "disclosure": "Phone calls: your own consent is enough. In person and on video, warn clearly before recording, for example: this conversation is being recorded. An unequivocal warning is required (State v. Bichsel, 1990), but nobody has to understand or agree (State v. Haase, 1995).",
+  "penalties": "A Class A misdemeanor: up to 364 days in jail and a fine up to $6,250. Recordings made unlawfully cannot be used as evidence in Oregon courts (ORS 41.910).",
+  "statuteRef": "ORS 165.540",
+  "notes": [
+    "The in-person notice rule survived a free-speech challenge: the full Ninth Circuit upheld it in Project Veritas v. Schmidt (January 2025), and the US Supreme Court declined review in October 2025.",
+    "Calling someone in an all-party state such as California? Their law may apply. California's Supreme Court applied its all-party rule to calls a broker recorded in Georgia (Kearney v. Salomon Smith Barney, 2006).",
+    "Oregon's recording law itself gives no right to sue. The damages section some guides cite (ORS 133.739) applies only to violations of the police interception rules, though it keeps other privacy lawsuits open."
+  ],
+  "sources": [
+    {
+      "title": "Oregon Revised Statutes chapter 165 (ORS 165.535 and 165.540), Oregon Legislature",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors165.html",
+      "kind": "statute"
+    },
+    {
+      "title": "ORS 165.540, Obtaining contents of communications (oregon.public.law)",
+      "url": "https://oregon.public.law/statutes/ors_165.540",
+      "kind": "secondary"
+    },
+    {
+      "title": "Project Veritas v. Schmidt, Ninth Circuit en banc opinion (January 7, 2025)",
+      "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2025/01/07/22-35271.pdf",
+      "kind": "court"
+    },
+    {
+      "title": "US Supreme Court docket 24-1061, Project Veritas v. Vasquez (petition denied October 6, 2025)",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/24-1061.html",
+      "kind": "court"
+    },
+    {
+      "title": "Oregon Department of Justice: Privacy law FAQs for businesses",
+      "url": "https://www.doj.state.or.us/consumer-protection/for-businesses/privacy-law-faqs-for-businesses/",
+      "kind": "regulator"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

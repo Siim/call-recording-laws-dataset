@@ -1,0 +1,54 @@
+{
+  "slug": "latvia",
+  "name": "Latvia",
+  "kind": "country",
+  "code": "LV",
+  "region": "eu",
+  "phoneConsent": "one-party",
+  "summary": "You may record a call you take part in without the other person's consent. Latvian criminal law targets outsiders who breach the secrecy of communications. A business must announce the recording before it starts, under the GDPR.",
+  "phoneCalls": "The Criminal Law (Krimināllikums, section 144) punishes breaching the secrecy of correspondence and unlawfully intercepting transmissions in electronic communications networks. In 2014 the State Police said anyone may record their own conversations to use as evidence; obtaining other people's conversations is what is banned. For purely personal use the GDPR does not apply, so you need not tell the other person, as long as you do not share the recording.",
+  "business": "The Data State Inspectorate treats call recordings as personal data. A business can rely on legitimate interest after a balancing test, but must tell the caller at the start of the call, with the purpose and a contact. Recording before that notice is not allowed. Put the details in a privacy notice, fix a retention period in advance, limit access and delete recordings once the purpose is met.",
+  "disclosure": "Give a short announcement before recording starts, with the purpose and a contact. The inspectorate's sample: \"To provide better customer service, this conversation is recorded\", followed by an email address for data questions and a link to the privacy policy.",
+  "penalties": "Breaching correspondence secrecy: up to 2 years in prison. Intercepting electronic transmissions: up to 3 years. Either for profit: up to 5 years. Fines and lighter penalties are also possible. GDPR fines reach EUR 20 million or 4% of turnover.",
+  "statuteRef": "Krimināllikums 144",
+  "openers": [
+    {
+      "lang": "lv",
+      "language": "Latvian",
+      "text": "Pirms sākam: es ierakstu savas sarunas, lai mani pieraksti būtu precīzi. Vai jums tas ir pieņemami?"
+    }
+  ],
+  "notes": [
+    "A 2025 answer on LV portāls, the official publisher's legal portal, says that outside purely personal use you must tell the other person and get consent. The inspectorate's own guidance accepts legitimate interest with prior notice.",
+    "No statute says in so many words that a participant may record. In 2020 the Senate (SKC-276/2020) accepted that an employee may, in some cases, secretly record a talk with the employer and use it in court."
+  ],
+  "sources": [
+    {
+      "title": "Krimināllikums (Criminal Law), section 144, likumi.lv",
+      "url": "https://likumi.lv/ta/id/88966-kriminallikums",
+      "kind": "statute"
+    },
+    {
+      "title": "#DVIskaidro: what businesses must consider when recording calls with clients (2025), Datu valsts inspekcija",
+      "url": "https://www.dvi.gov.lv/lv/jaunums/dviskaidro-kas-janem-vera-komersantiem-ierakstot-telefonsarunas-ar-klientiem",
+      "kind": "regulator"
+    },
+    {
+      "title": "LV portāls: Sarunas drīkst ierakstīt (State Police answer, 2014)",
+      "url": "https://lvportals.lv/e-konsultacijas/4460-sarunas-drikst-ierakstit-2014",
+      "kind": "secondary"
+    },
+    {
+      "title": "LV portāls: Telefonsarunas ieraksta veikšanai svarīgs ir mērķis (2025)",
+      "url": "https://lvportals.lv/e-konsultacijas/36526-telefonsarunas-ieraksta-veiksanai-svarigs-ir-merkis-2025",
+      "kind": "secondary"
+    },
+    {
+      "title": "Senāts (Supreme Court), case SKC-276/2020: an employee's secret recording as evidence, at.gov.lv",
+      "url": "https://www.at.gov.lv/lv/jaunumi/par-tiesu-lietam/senats-mobinga-ilgums-ir-javerte-kopsakara-ar-citam-psihologiska-terora-pazimem-10032",
+      "kind": "court"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

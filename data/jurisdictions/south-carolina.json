@@ -1,0 +1,43 @@
+{
+  "slug": "south-carolina",
+  "name": "South Carolina",
+  "kind": "us-state",
+  "code": "SC",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "You can record a call you take part in without asking the others. South Carolina law allows recording when you are on the call or when one participant agreed beforehand.",
+  "phoneCalls": "South Carolina's wiretap law (Code of Laws sections 17-30-20 and 17-30-30) makes intercepting a call or other electronic communication a felony. Section 17-30-30(C) exempts a person who is a party to the communication, or who has one party's prior consent. Federal law (18 U.S.C. 2511) adds one limit: the recording must not be made to commit a crime or a civil wrong.",
+  "business": "South Carolina sets no notice rule for a participant who records, and it has no general consumer privacy law. If the other person may be in an all-party state such as California or Washington, announce the recording and get consent. Take care with recordings made by others: disclosing or using a call you know was illegally intercepted is also a felony.",
+  "disclosure": "As a participant, your own consent is enough. South Carolina requires no beep or announcement. To record a call you are not part of, get one participant's consent before the recording starts.",
+  "penalties": "A felony: up to 5 years in prison, a fine up to $5,000, or both. Victims can sue for actual damages of at least $500 a day or $25,000, whichever is higher, plus punitive damages and legal fees.",
+  "statuteRef": "S.C. Code 17-30-30",
+  "notes": [
+    "In-person conversations follow the same one-party rule where the speaker expects privacy. Talk in open public places can be recorded without consent.",
+    "A separate misdemeanor (Code section 16-17-470) covers eavesdropping, peeping and using audio or video devices to spy on others.",
+    "The consent exception dates from 2002 and, according to the official history notes, has not been amended since."
+  ],
+  "sources": [
+    {
+      "title": "South Carolina Code of Laws, Title 17, Chapter 30: Interception of Wire, Electronic and Oral Communications (South Carolina Legislature)",
+      "url": "https://www.scstatehouse.gov/code/t17c030.php",
+      "kind": "statute"
+    },
+    {
+      "title": "18 U.S.C. 2511, federal Wiretap Act (govinfo)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partI-chap119-sec2511.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: South Carolina recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/south-carolina/",
+      "kind": "secondary"
+    },
+    {
+      "title": "State data privacy laws overview (RecordingLaw, 2026)",
+      "url": "https://www.recordinglaw.com/us-laws/data-privacy-laws/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

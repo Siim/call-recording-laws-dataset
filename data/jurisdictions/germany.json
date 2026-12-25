@@ -1,0 +1,54 @@
+{
+  "slug": "germany",
+  "name": "Germany",
+  "kind": "country",
+  "code": "DE",
+  "region": "eu",
+  "phoneConsent": "all-party",
+  "summary": "Everyone on the call must agree before you record it. Under German criminal law, recording another person's non-public words without permission is a crime, even when you take part in the conversation.",
+  "phoneCalls": "Section 201 of the Criminal Code (Strafgesetzbuch) makes it a crime to record another person's non-public spoken words without authorization, or to use or share such a recording. There is no exception for participants, so you need the other person's consent. Listening in with a device to words not meant for you is also a crime. The same rule covers face-to-face talks.",
+  "business": "The GDPR also applies. German regulators say recording a call is generally lawful only with the caller's consent, asked before recording starts. Legitimate interest usually does not justify it. Separate rules protect your own staff, and a works council has a say in technology that monitors employees. Investment firms must record calls about client orders, tell clients in advance and keep recordings for five years.",
+  "disclosure": "Ask before you start recording and wait for a clear yes, or a key press on an automated line. Regulators say that only offering a chance to object and then carrying on with the call is not valid consent. Keep proof that consent was given.",
+  "penalties": "Recording or sharing without permission: up to 3 years in prison or a fine (up to 5 years for public officials). Attempts are punishable. Recordings and listening devices can be confiscated. GDPR fines are separate.",
+  "statuteRef": "StGB § 201",
+  "openers": [
+    {
+      "lang": "de",
+      "language": "German",
+      "text": "Bevor wir beginnen: Ich zeichne meine Gespräche auf, damit ich genaue Notizen machen kann. Sind Sie damit einverstanden?"
+    }
+  ],
+  "notes": [
+    "The consent rule for businesses comes from a joint resolution of the German data protection authorities (Datenschutzkonferenz, 23 March 2018). That consent does not cover biometric analysis of the caller's voice.",
+    "Repeating in public what an unlawfully recorded person said is punishable only if it can harm their legitimate interests. It is not unlawful when it serves overriding public interests (Section 201(2))."
+  ],
+  "sources": [
+    {
+      "title": "Strafgesetzbuch § 201: Verletzung der Vertraulichkeit des Wortes",
+      "url": "https://www.gesetze-im-internet.de/stgb/__201.html",
+      "kind": "statute"
+    },
+    {
+      "title": "Datenschutzkonferenz: Beschluss vom 23.03.2018, Aufzeichnung von Telefongesprächen",
+      "url": "https://www.datenschutzkonferenz-online.de/media/dskb/20180323_dskb_aufzeichnung_telefon.pdf",
+      "kind": "regulator"
+    },
+    {
+      "title": "Wertpapierhandelsgesetz § 83 (recording of client order calls)",
+      "url": "https://www.gesetze-im-internet.de/wphg/__83.html",
+      "kind": "statute"
+    },
+    {
+      "title": "Betriebsverfassungsgesetz § 87(1) no. 6 (works council co-determination on monitoring technology)",
+      "url": "https://www.gesetze-im-internet.de/betrvg/__87.html",
+      "kind": "statute"
+    },
+    {
+      "title": "datenschutzticker.de: Aufzeichnung von Telefongesprächen, Einwilligung erforderlich?",
+      "url": "https://www.datenschutzticker.de/2023/07/aufzeichnung-von-telefongespraechen-dsgvo-konform-moeglich/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

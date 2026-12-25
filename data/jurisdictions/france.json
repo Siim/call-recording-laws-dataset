@@ -1,0 +1,55 @@
+{
+  "slug": "france",
+  "name": "France",
+  "kind": "country",
+  "code": "FR",
+  "region": "eu",
+  "phoneConsent": "all-party",
+  "summary": "Everyone must agree before you record a private or confidential conversation. French criminal law punishes recording such words without the speaker's consent, and a business must also tell callers at the start of the call.",
+  "phoneCalls": "Article 226-1 of the Criminal Code (Code pénal) punishes deliberately invading someone's private life by capturing, recording or transmitting, without their consent, words spoken in a private or confidential capacity. The text does not exempt participants. Consent is presumed when the recording is made openly, in full view of the people concerned, and they do not object although they could. It also covers face-to-face talks.",
+  "business": "Under the GDPR, the CNIL allows recording only for a recognized need (training, evaluation, service quality, proof of a contract) and bans permanent or systematic recording unless a law allows it. Tell callers at the start. Keep recordings up to six months, analysis notes up to one year. Consult staff representatives (CSE) first. Insurance canvassing calls must be recorded by law.",
+  "disclosure": "Inform callers in two steps: a short spoken notice at the start (that you record, why, and that they can object), then full details on a website or through a phone key. Callers must be able to object before the call ends.",
+  "penalties": "Article 226-1: up to 1 year in prison and a EUR 45,000 fine. The CNIL can also fine businesses under the GDPR, and treats recording every call as a breach of data minimization.",
+  "statuteRef": "Code pénal 226-1",
+  "openers": [
+    {
+      "lang": "fr",
+      "language": "French",
+      "text": "Avant de commencer : j'enregistre mes appels afin de pouvoir prendre des notes précises. Êtes-vous d'accord ?"
+    }
+  ],
+  "notes": [
+    "The Cour de cassation holds that secretly recording your own call is not a crime when the talk is only about work (2006, 2023). Calls touching private life are covered, so the stricter reading is used here.",
+    "Since a Cour de cassation plenary ruling of 22 December 2023, a secret recording can be accepted as evidence in civil cases if it is indispensable and the harm to privacy is strictly proportionate.",
+    "The CNIL's main page on call recording dates from 2009 and is marked as being updated. A CNIL HR retention reference from April 2026 keeps the six-month limit for training and quality recordings."
+  ],
+  "sources": [
+    {
+      "title": "Code pénal, article 226-1 (Légifrance, as amended by the law of 21 March 2024)",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049312755",
+      "kind": "statute"
+    },
+    {
+      "title": "Cour de cassation, chambre criminelle, 14 February 2006, no. 05-84.384 (Juricaf)",
+      "url": "https://juricaf.org/arret/FRANCE-COURDECASSATION-20060214-0584384",
+      "kind": "court"
+    },
+    {
+      "title": "CNIL: L'écoute et l'enregistrement des appels sur le lieu de travail",
+      "url": "https://www.cnil.fr/fr/lecoute-et-lenregistrement-des-appels-sur-le-lieu-de-travail",
+      "kind": "regulator"
+    },
+    {
+      "title": "CNIL: L'enregistrement des conversations téléphoniques afin d'établir la preuve de la formation d'un contrat",
+      "url": "https://www.cnil.fr/fr/lenregistrement-des-conversations-telephoniques-afin-detablir-la-preuve-de-la-formation-dun-contrat",
+      "kind": "regulator"
+    },
+    {
+      "title": "CNIL: Référentiel, durées de conservation, gestion des ressources humaines (April 2026, updated May 2026)",
+      "url": "https://www.cnil.fr/sites/default/files/2026-04/referentiel_durees_de_conservation_gestion_des_ressources_humaines.pdf",
+      "kind": "regulator"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

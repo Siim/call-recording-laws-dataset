@@ -1,0 +1,53 @@
+{
+  "slug": "finland",
+  "name": "Finland",
+  "kind": "country",
+  "code": "FI",
+  "region": "eu",
+  "phoneConsent": "one-party",
+  "summary": "You may record a call you take part in without telling the other person. Finnish criminal law only punishes recording speech not meant for you, or unlawfully intercepting messages. A business must tell callers before recording, under data protection law.",
+  "phoneCalls": "Chapter 24, section 5 of the Criminal Code (eavesdropping) covers using a technical device to record speech not meant for you. A conversation you take part in is meant for you, so recording it is not eavesdropping. Chapter 38, section 3 (secrecy of communications) covers unlawfully obtaining the content of calls. The Act on Electronic Communications Services (section 136) lets a party to a call process their own communications.",
+  "business": "Under the GDPR and the Finnish Data Protection Act, a business or employer must tell the people on the call before recording, have a legal basis and a clear purpose, and keep recordings no longer than needed. Callers can ask for a copy of their recording. In a 2026 case before the Data Protection Ombudsman, the company accepted that this right applies even to callers without a customer account.",
+  "disclosure": "Tell people before recording starts, with the purpose and where to read more, for example in a short announcement at the start of the call. A private person recording their own calls for personal use has no duty to announce it.",
+  "penalties": "Eavesdropping: a fine or up to 1 year in prison. Violating the secrecy of communications: a fine or up to 2 years. GDPR fines go up to EUR 20 million or 4% of turnover.",
+  "statuteRef": "Rikoslaki 24:5 and 38:3",
+  "openers": [
+    {
+      "lang": "fi",
+      "language": "Finnish",
+      "text": "Ennen kuin aloitamme: tallennan puheluni, jotta saan niistä tarkat muistiinpanot. Sopiiko se teille?"
+    },
+    {
+      "lang": "sv",
+      "language": "Swedish",
+      "text": "Innan vi börjar: jag spelar in mina samtal för att kunna föra noggranna anteckningar. Går det bra?"
+    }
+  ],
+  "notes": [
+    "The eavesdropping section still has its 2000 wording in the consolidated Criminal Code of September 2026; the secrecy of communications section was last amended in 2015."
+  ],
+  "sources": [
+    {
+      "title": "Rikoslaki 39/1889 (Criminal Code), Finlex",
+      "url": "https://finlex.fi/fi/lainsaadanto/1889/39",
+      "kind": "statute"
+    },
+    {
+      "title": "Laki sähköisen viestinnän palveluista 917/2014 (Act on Electronic Communications Services), section 136, Finlex",
+      "url": "https://finlex.fi/fi/lainsaadanto/2014/917",
+      "kind": "statute"
+    },
+    {
+      "title": "Data Protection Ombudsman decision 4930/163/2020: informing callers that calls are recorded, Finlex",
+      "url": "https://finlex.fi/en/authorities/data-protection-ombudsman/2020/701",
+      "kind": "regulator"
+    },
+    {
+      "title": "Data Protection Ombudsman decision 34/2026: access to a call recording, Finlex",
+      "url": "https://finlex.fi/en/authorities/data-protection-ombudsman/2026/34",
+      "kind": "regulator"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

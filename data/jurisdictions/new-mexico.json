@@ -1,0 +1,48 @@
+{
+  "slug": "new-mexico",
+  "name": "New Mexico",
+  "kind": "us-state",
+  "code": "NM",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "One-party consent: you may record a call you take part in without telling the others. New Mexico's law only bans taking a phone message without the consent of a sender or intended recipient, and you are one of them.",
+  "phoneCalls": "New Mexico's interference with communications law (NMSA 1978, 30-12-1) makes it a misdemeanor to read, interrupt, take or copy a telephone or telegraph message without the consent of a sender or intended recipient. As a participant you can give that consent. The statute is written for wire lines; for mobile and internet calls, federal law (18 U.S.C. 2511(2)(d)) also allows one-party recording.",
+  "business": "New Mexico law requires no announcement, but announce on calls with people in all-party states. New Mexico has no general consumer privacy law as of 2026; comprehensive bills in 2025 and 2026 stalled. Its Unfair Practices Act can still be used against misleading data handling.",
+  "disclosure": "Your own consent as the sender or recipient is enough; no beep or announcement is required. Consent can be express or implied (State v. Templeton, 2007).",
+  "penalties": "A misdemeanor. A person whose call was unlawfully taped or disclosed can sue for actual damages or $100 per day (at least $1,000), plus punitive damages, attorney fees and costs (NMSA 30-12-11).",
+  "statuteRef": "NMSA 1978, 30-12-1",
+  "notes": [
+    "In-person conversations fall outside the statute, which covers telephone and telegraph lines. A 1977 court held that a device hidden on a participant was not the eavesdropping it punishes (State v. Hogervorst).",
+    "The statute dates from 1963 and was last amended in 1979, before mobile phones. That is why federal law matters for mobile and internet calls.",
+    "Calling someone in an all-party state such as California? Their law may apply. California's Supreme Court applied its all-party rule to calls a broker recorded in Georgia (Kearney v. Salomon Smith Barney, 2006)."
+  ],
+  "sources": [
+    {
+      "title": "NMSA 1978 Chapter 30, Criminal Offenses (includes 30-12-1 and 30-12-11), NMOneSource, New Mexico Compilation Commission",
+      "url": "https://nmonesource.com/nmos/nmsa/en/item/4371/index.do",
+      "kind": "statute"
+    },
+    {
+      "title": "NMSA 30-12-1, Interference with communications; exception (Justia, 2024)",
+      "url": "https://law.justia.com/codes/new-mexico/chapter-30/article-12/section-30-12-1",
+      "kind": "secondary"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: New Mexico recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/new-mexico/",
+      "kind": "secondary"
+    },
+    {
+      "title": "18 U.S.C. 2511, federal Wiretap Act (Cornell LII)",
+      "url": "https://www.law.cornell.edu/uscode/text/18/2511",
+      "kind": "statute"
+    },
+    {
+      "title": "Kearney v. Salomon Smith Barney, California Supreme Court (2006)",
+      "url": "https://caselaw.findlaw.com/court/ca-supreme-court/1099204.html",
+      "kind": "court"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

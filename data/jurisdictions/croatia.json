@@ -1,0 +1,55 @@
+{
+  "slug": "croatia",
+  "name": "Croatia",
+  "kind": "country",
+  "code": "HR",
+  "region": "eu",
+  "phoneConsent": "all-party",
+  "summary": "Everyone on the call must agree before you record it. Croatia's Criminal Code makes it a crime to record another person's non-public words without authorization, and this also covers a participant in the call.",
+  "phoneCalls": "Criminal Code Article 143 punishes anyone who records another person's non-public spoken words without authorization. Unlike the eavesdropping offence, the recording offence is not limited to words not meant for you, so it covers participants too. Using the recording or making it available to a third person is also a crime. There is no crime if the act serves the public interest or another interest that outweighs privacy.",
+  "business": "GDPR applies, supervised by the data protection agency AZOP. Fix a legal basis before you start recording; if you rely on legitimate interest, do and document the balancing test first. The Electronic Communications Act allows lawful recording of business communications as evidence of commercial transactions. In 2023 AZOP fined a debt collector EUR 5.47 million, partly for recording calls without a legal basis and with unclear notice.",
+  "disclosure": "Tell callers plainly at the start that the call is being recorded and why. AZOP says the wording should be \"this call is being recorded for the purpose of...\", and \"may be recorded\" is not clear enough. Consent from every participant removes the crime, so ask before you record.",
+  "penalties": "Up to 3 years in prison for recording, or for using or sharing the recording, and 6 months to 5 years for an official. Prosecuted at the victim's request. Recordings and devices are confiscated. GDPR fines apply to businesses.",
+  "statuteRef": "Kazneni zakon čl. 143",
+  "openers": [
+    {
+      "lang": "hr",
+      "language": "Croatian",
+      "text": "Prije nego što počnemo: snimam svoje pozive da bi moje bilješke bile točne. Slažete li se s tim?"
+    }
+  ],
+  "notes": [
+    "Croatian legal scholarship reads Article 143 as covering a participant who secretly records a conversation, unless an overriding interest applies, such as exposing a crime.",
+    "Article 143 was last amended in 2015 (NN 56/15). The later Criminal Code amendments, up to 2025, left it unchanged.",
+    "Courts are split. Supreme Court rulings from 2012 to 2014 excluded such recordings as evidence, but in 2015 the Zagreb County Court admitted one, finding that recording words addressed to you did not breach privacy."
+  ],
+  "sources": [
+    {
+      "title": "Kazneni zakon, Narodne novine 125/2011 (Article 143)",
+      "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2011_11_125_2498.html",
+      "kind": "statute"
+    },
+    {
+      "title": "AZOP: EUR 5.47 million fine on EOS Matrix, including call recording findings (5 October 2023)",
+      "url": "https://azop.hr/agenciji-za-naplatu-potrazivanja-eos-matrix-d-o-o-izrecena-upravna-novcana-kazna-u-iznosu-od-547-milijuna-eura/",
+      "kind": "regulator"
+    },
+    {
+      "title": "Kazneni zakon, consolidated text with amendment history (Zakon.hr)",
+      "url": "https://www.zakon.hr/z/98/kazneni-zakon",
+      "kind": "secondary"
+    },
+    {
+      "title": "Karas: court practice on secretly recording a conversation partner (Policija i sigurnost, 2015)",
+      "url": "https://policijska-akademija.gov.hr/UserDocsImages/onkd/4-2015/zkaras.pdf",
+      "kind": "secondary"
+    },
+    {
+      "title": "Telegram.hr: Zagreb County Court admits a secretly recorded conversation as evidence (4 November 2015)",
+      "url": "https://www.telegram.hr/politika-kriminal/sud-odlucio-da-je-snimka-o-mitu-zakonit-dokaz-iako-je-razgovor-tajno-zabiljezen-diktafonom-i-bez-ikakvog-naloga/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

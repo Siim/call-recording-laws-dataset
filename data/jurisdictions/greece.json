@@ -1,0 +1,55 @@
+{
+  "slug": "greece",
+  "name": "Greece",
+  "kind": "country",
+  "code": "GR",
+  "region": "eu",
+  "phoneConsent": "all-party",
+  "summary": "Everyone on the call must agree before you record it. Greece's Penal Code makes recording your own phone call or private conversation without the other person's express consent a felony.",
+  "phoneCalls": "Penal Code Article 370A punishes anyone who records the content of their phone call with another person without that person's express consent, and the same applies to private face-to-face conversations. The electronic communications privacy law (Law 3471/2006, Article 4) also bans listening to, storing or monitoring calls unless a law allows it.",
+  "business": "A business may record calls only in lawful professional practice, to prove a commercial transaction or other business communication, and only when it needs proof that a specific call happened and what was said (Law 3471/2006, Article 4(3)). The data protection authority (HDPA) rejects vague aims such as quality service. GDPR and Law 4624/2019 apply. Keep recordings only as long as strictly needed.",
+  "disclosure": "Ask first and get a clear yes, because the Penal Code requires express consent. For business recordings the HDPA accepts a recorded announcement before the conversation starts, saying that the call is recorded and why. Fuller GDPR details can go on your website.",
+  "penalties": "Recording your own call or conversation without express consent, or using such a recording, is a felony with up to 10 years in prison. The HDPA can also impose administrative fines on businesses that record unlawfully.",
+  "statuteRef": "Penal Code Art. 370A; Law 3471/2006 Art. 4",
+  "openers": [
+    {
+      "lang": "el",
+      "language": "Greek",
+      "text": "Πριν ξεκινήσουμε: καταγράφω τις κλήσεις μου για να έχω ακριβείς σημειώσεις. Συμφωνείτε;"
+    }
+  ],
+  "notes": [
+    "Law 5002/2022 (December 2022) rewrote the penalties in Article 370A. Secret recording of calls and private conversations is now a felony with up to 10 years in prison. No later change was found.",
+    "The HDPA says prior notice is enough for business recordings, but Law 3471/2006 asks both parties to consent after notice and the Penal Code asks for express consent. The stricter reading is shown.",
+    "The HDPA reads the business exception narrowly. It rejected recording every call to deal with threatening callers, sample recording for staff training without safeguards, and recording for quality service."
+  ],
+  "sources": [
+    {
+      "title": "Law 5002/2022, Government Gazette A' 228/9.12.2022, Article 10 (new text of Penal Code Article 370A)",
+      "url": "https://adae.gov.gr/images/nomothetiko-plaisio/FEK_228_A_9_12-2022.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "Law 3471/2006 on privacy in electronic communications (text published by the HDPA)",
+      "url": "https://www.dpa.gr/sites/default/files/2019-09/%CE%9D3471_06.PDF",
+      "kind": "statute"
+    },
+    {
+      "title": "HDPA: recording of telephone calls",
+      "url": "https://www.dpa.gr/el/enimerwtiko/thematikes_enotites/electronikesepikoinwnies/katagrafitilefwnikwn",
+      "kind": "regulator"
+    },
+    {
+      "title": "HDPA: permitted purposes of call recording",
+      "url": "https://www.dpa.gr/el/enimerwtiko/thematikes_enotites/electronikesepikoinwnies/katagrafitilefwnikwn/epexergasia_dedomenwn_katagrafh",
+      "kind": "regulator"
+    },
+    {
+      "title": "HDPA: obligations of controllers who record calls",
+      "url": "https://www.dpa.gr/el/enimerwtiko/thematikes_enotites/electronikesepikoinwnies/katagrafitilefwnikwn/ypoxrewseis_upeuthinwn_katagrafh",
+      "kind": "regulator"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "massachusetts",
+  "name": "Massachusetts",
+  "kind": "us-state",
+  "code": "MA",
+  "region": "us",
+  "phoneConsent": "all-party",
+  "summary": "Everyone on the call must know before you record it. Massachusetts makes secret recording a crime even when nobody expects privacy, but if everyone clearly knows, a separate yes is not required.",
+  "phoneCalls": "The Massachusetts wiretap law (General Laws chapter 272, section 99) makes it a crime to secretly record a wire or oral communication unless all parties gave prior authority. A recording is secret when a person does not actually know about it (Commonwealth v. Jackson, 1976). It applies to phone calls even when nobody expects privacy. Federal law is one-party, but this stricter rule governs.",
+  "business": "Announce the recording at the start of every call so that everyone knows, and keep the announcement on the recording. A hidden recording of a business call is a crime like any other. Massachusetts law may also apply when you call someone there from another state.",
+  "disclosure": "What counts is that everyone actually knows, shown clearly by what they say or do (Commonwealth v. Jackson, 1976). Telling people at the start, or recording in plain sight, works (Commonwealth v. Hyde, 2001). Once all parties are aware, a separate yes is not needed (Curtatone v. Barstool Sports, 2021).",
+  "penalties": "Secret recording is a felony: up to 5 years in prison and a fine up to $10,000. Victims can sue for actual damages of at least $100 a day or $1,000, plus punitive damages and legal fees.",
+  "statuteRef": "Mass. Gen. Laws ch. 272, s. 99",
+  "notes": [
+    "In 2020 the federal appeals court for Massachusetts held the law cannot be used against secretly recording police officers doing their jobs in public (Project Veritas v. Rollins). This does not cover private or business calls.",
+    "The law has no privacy exception: secretly recording even a conversation in public is covered (Commonwealth v. Hyde, 2001)."
+  ],
+  "sources": [
+    {
+      "title": "Mass. Gen. Laws ch. 272, s. 99, Interception of wire and oral communications (Massachusetts Legislature)",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter272/Section99",
+      "kind": "statute"
+    },
+    {
+      "title": "Project Veritas Action Fund v. Rollins, Nos. 19-1586, 19-1629, 19-1640 (1st Cir. 2020)",
+      "url": "https://media.ca1.uscourts.gov/pdf.opinions/19-1586P-01A.pdf",
+      "kind": "court"
+    },
+    {
+      "title": "18 U.S.C. 2511, federal Wiretap Act (U.S. Code on GovInfo)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partI-chap119-sec2511.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "RCFP Reporter's Recording Guide: Massachusetts",
+      "url": "https://www.rcfp.org/reporters-recording-guide/massachusetts/",
+      "kind": "secondary"
+    },
+    {
+      "title": "RCFP: Introduction to the Reporter's Recording Guide",
+      "url": "https://www.rcfp.org/introduction-to-reporters-recording-guide/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

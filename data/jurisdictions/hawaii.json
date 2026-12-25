@@ -1,0 +1,48 @@
+{
+  "slug": "hawaii",
+  "name": "Hawaii",
+  "kind": "us-state",
+  "code": "HI",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "One person on the call can record it, and that can be you. The same one-party rule covers in-person talks you take part in; a separate privacy law bans planting recording devices in private places without consent.",
+  "phoneCalls": "Hawaii Revised Statutes 803-42(b)(3)(A) allows a person to intercept a wire, oral or electronic communication when that person is a party, or one party gave prior consent. The exception is lost if the aim is to commit a crime or a civil wrong. So you may record your own calls, and in-person talks you take part in, without telling the others.",
+  "business": "Hawaii's recording law does not require a beep or announcement when you or your staff take part in a call or meeting. Never leave a recorder in a private room to capture talks you are not part of. Callers in all-party states such as California should be told at the start.",
+  "disclosure": "Your own consent as a participant is enough for calls and in-person talks, with no announcement needed. In someone's home or hotel room, ask before you record: the privacy law's wording is broad.",
+  "penalties": "Unlawful interception is a class C felony: up to 5 years in prison and a $10,000 fine. Victims can sue for at least $10,000. Planting a recorder in a private place is a misdemeanor (up to 1 year, $2,000).",
+  "statuteRef": "Haw. Rev. Stat. 803-42 and 711-1111",
+  "notes": [
+    "Some guides list Hawaii as all-party in private places. Its privacy law (711-1111) bans installing or using a recording device in a private place, such as a home, without consent of those entitled to privacy there.",
+    "In State v. Lee (1984), the Hawaii Supreme Court found an undercover officer's hidden recording in a private office lawful, relying on commentary that such rules do not stop one party recording another. No later ruling on this was found.",
+    "If the other person is in an all-party state such as California, that state's law can apply to your call (Kearney v. Salomon Smith Barney, California Supreme Court, 2006)."
+  ],
+  "sources": [
+    {
+      "title": "Hawaii Revised Statutes 803-42, Interception, access, and disclosure of wire, oral, or electronic communications",
+      "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0803/HRS_0803-0042.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Hawaii Revised Statutes 711-1111, Violation of privacy in the second degree",
+      "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0711/HRS_0711-1111.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Supreme Court of Hawaii: State v. Lee, 67 Haw. 307, 686 P.2d 816 (1984) (vLex)",
+      "url": "https://case-law.vlex.com/vid/state-v-lee-no-887817999",
+      "kind": "court"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Hawaii recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/hawaii/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Wikipedia: Telephone call recording laws",
+      "url": "https://en.wikipedia.org/wiki/Telephone_call_recording_laws",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

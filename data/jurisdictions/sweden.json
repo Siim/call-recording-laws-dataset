@@ -1,0 +1,54 @@
+{
+  "slug": "sweden",
+  "name": "Sweden",
+  "kind": "country",
+  "code": "SE",
+  "region": "eu",
+  "phoneConsent": "one-party",
+  "summary": "You may record a call you take part in without telling the other person. The Penal Code only bans secretly recording conversations you are not part of. A business must have a lawful reason under the GDPR and inform callers.",
+  "phoneCalls": "The Penal Code (Brottsbalken, chapter 4, section 9 a) punishes secretly listening to or recording, with a technical device, private talk, conversations between others or closed meetings that you do not take part in. Section 8 covers unlawfully accessing messages carried by a telecom operator. A participant may therefore record. The data protection authority IMY says recording a call for private use is not prohibited.",
+  "business": "Voice recordings are usually personal data, so a business needs a legal basis under the GDPR and a real need: the authority found a clinic that recorded every call could not justify it. Callers must be properly informed that the call is recorded. Employees have the right to clear advance information about checks, and an employer cannot rely on their consent.",
+  "disclosure": "Callers must be clearly told that the call is recorded, at the start. Give the purpose and where to read more. Private recordings for your own use need no announcement, but sharing them widely brings GDPR duties, including telling the people recorded.",
+  "penalties": "Unlawful eavesdropping and breaching telecom secrecy: a fine or up to 2 years in prison each. GDPR fines go up to EUR 20 million or 4% of turnover.",
+  "statuteRef": "Brottsbalken 4:8 and 4:9 a",
+  "openers": [
+    {
+      "lang": "sv",
+      "language": "Swedish",
+      "text": "Innan vi börjar: jag spelar in mina samtal för att kunna föra noggranna anteckningar. Går det bra?"
+    }
+  ],
+  "notes": [
+    "The unlawful eavesdropping section dates from 1975 and is unchanged in the consolidated Penal Code (amendments up to SFS 2026:1656).",
+    "According to IMY, people can ask for the parts of a recording where they are heard."
+  ],
+  "sources": [
+    {
+      "title": "Brottsbalk (1962:700), chapter 4, Riksdagen",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/brottsbalk-1962700_sfs-1962-700/",
+      "kind": "statute"
+    },
+    {
+      "title": "IMY: Är det förbjudet för en privatperson att spela in telefonsamtal?",
+      "url": "https://www.imy.se/vanliga-fragor-och-svar/ar-det-forbjudet-for-en-privatperson-att-spela-in-telefonsamtal/",
+      "kind": "regulator"
+    },
+    {
+      "title": "IMY: Fel av barnklinik spela in alla samtal (2012)",
+      "url": "https://www.imy.se/om-oss/arkiv/nyhetsarkiv/fel-av-barnklinik-spela-in-alla-samtal/",
+      "kind": "regulator"
+    },
+    {
+      "title": "IMY: Kontroll och övervakning av anställda",
+      "url": "https://www.imy.se/verksamhet/dataskydd/dataskydd-pa-olika-omraden/arbetsliv/kontroll-och-overvakning-av-anstallda/",
+      "kind": "regulator"
+    },
+    {
+      "title": "IMY: Har jag rätt att ta del av en ljudinspelning där min röst förekommer?",
+      "url": "https://www.imy.se/vanliga-fragor-och-svar/har-jag-ratt-att-ta-del-av-en-ljudinspelning-dar-min-rost-forekommer/",
+      "kind": "regulator"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

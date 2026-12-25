@@ -1,0 +1,48 @@
+{
+  "slug": "missouri",
+  "name": "Missouri",
+  "kind": "us-state",
+  "code": "MO",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "You may record a call you take part in without the other person's consent. Missouri's wiretap law lets a party, or someone with one party's prior consent, intercept a phone call, unless the aim is a crime or another wrongful act.",
+  "phoneCalls": "Missouri's wiretap law (Mo. Rev. Stat. 542.402) makes knowingly intercepting a wire communication a class E felony, but allows it when the person is a party or one party gave prior consent, unless the purpose is a crime or another wrongful act. Calls between a cell phone and a landline count as wire communications (Lee v. Lee, 1998). Federal law is also one-party.",
+  "business": "No notice is needed on calls your own staff take part in. Announce the recording when you call people in all-party states, since the stricter law may apply. For private in-person meetings, asking everyone first is the cautious choice, since few court cases cover them.",
+  "disclosure": "Your own consent as a participant is enough for phone calls in Missouri. For calls with people in stricter states, and for private meetings, say at the start that you record; a person who is warned and keeps talking is generally treated as consenting.",
+  "penalties": "Unlawful interception is a class E felony: up to 4 years and a fine up to $10,000. Victims can sue for the greater of actual damages, $100 a day or $10,000, plus fees and, for willful violations, punitive damages.",
+  "statuteRef": "Mo. Rev. Stat. 542.402",
+  "notes": [
+    "Missouri courts have not decided whether calls between two cell phones, or text messages, are wire communications. Either way, federal law lets a party record.",
+    "In person, Missouri bans only devices that transmit the conversation by radio, with no exception for a participant. An ordinary recorder falls outside that ban, but a press-law guide advises asking everyone before recording a private meeting.",
+    "The current text, in force since January 1, 2017, sets the penalty as a class E felony."
+  ],
+  "sources": [
+    {
+      "title": "Mo. Rev. Stat. 542.402, Wiretapping prohibited (Missouri Revisor of Statutes)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=542.402",
+      "kind": "statute"
+    },
+    {
+      "title": "Mo. Rev. Stat. 542.400, Definitions (Missouri Revisor of Statutes)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=542.400",
+      "kind": "statute"
+    },
+    {
+      "title": "Mo. Rev. Stat. 542.418, Civil action (Missouri Revisor of Statutes)",
+      "url": "https://revisor.mo.gov/main/OneSection.aspx?section=542.418",
+      "kind": "statute"
+    },
+    {
+      "title": "RCFP Reporter's Recording Guide: Missouri",
+      "url": "https://www.rcfp.org/reporters-recording-guide/missouri/",
+      "kind": "secondary"
+    },
+    {
+      "title": "RCFP: Introduction to the Reporter's Recording Guide",
+      "url": "https://www.rcfp.org/introduction-to-reporters-recording-guide/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

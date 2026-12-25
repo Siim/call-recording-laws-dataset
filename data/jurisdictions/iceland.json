@@ -1,0 +1,49 @@
+{
+  "slug": "iceland",
+  "name": "Iceland",
+  "kind": "country",
+  "code": "IS",
+  "region": "europe",
+  "phoneConsent": "all-party",
+  "summary": "Tell the other person at the start of the call that you will record it. You need to tell them, not get their agreement. Iceland's Electronic Communications Act sets this rule for anyone on a call, unless the other person clearly already knows.",
+  "phoneCalls": "Article 91 of the Electronic Communications Act (lög um fjarskipti, no. 70/2022) says a party to a call who wants to record it must tell the other person at the start. Telling them is enough: the law does not require their agreement. No notice is needed when the other person can clearly be assumed to know. Public bodies may record incoming calls where needed for national or public security.",
+  "business": "The same notice rule applies to businesses. Recordings must also be handled under data protection law (Act 90/2018 and the GDPR), so a business needs a lawful basis, a clear purpose and a retention limit. Do not rely on the \"already knows\" exception: the telecom regulator reads it narrowly.",
+  "disclosure": "Say at the start of the call that you intend to record it. The Act requires notice, not agreement, so the other person can decide whether to continue. No separate notice is needed when they unquestionably already know. An automated message they never hear does not count.",
+  "penalties": "Breaches can bring administrative fines (up to 4% of turnover for companies, ISK 10,000 to 10 million for individuals). Intentional breaches: fines, or up to 2 years in prison if serious or repeated, 3 years if for gain.",
+  "statuteRef": "Lög um fjarskipti 70/2022, 91. gr.",
+  "openers": [
+    {
+      "lang": "is",
+      "language": "Icelandic",
+      "text": "Áður en við byrjum: ég tek upp símtölin mín svo ég geti skrifað nákvæma minnispunkta. Er það í lagi?"
+    }
+  ],
+  "notes": [
+    "This is a notice rule: the other person must be told, but need not agree. It is listed as all-party because secret recording is not allowed. Act 70/2022 replaced Act 81/2003, which had a matching rule, on 1 September 2022.",
+    "Lawyers face a stricter rule: the regulator's 2023 decision notes that Icelandic lawyers' ethics rules (article 7) bar them from recording calls without the consent of those involved."
+  ],
+  "sources": [
+    {
+      "title": "Lög um fjarskipti nr. 70/2022 (Electronic Communications Act), Stjórnartíðindi",
+      "url": "https://island.is/stjornartidindi/nr?RecordID=071f9e66-7028-4720-85c3-9e6293658c98",
+      "kind": "statute"
+    },
+    {
+      "title": "Lög um fjarskipti nr. 70/2022, official PDF, Stjórnartíðindi",
+      "url": "https://adverts.stjornartidindi.is/A_nr_70_2022.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "Fjarskiptastofa (telecom regulator) decision 5/2023: duty to announce call recording",
+      "url": "https://fjarskiptastofa.is/library/?itemid=44fe667c-6ab3-4d44-9768-150a726dfc56",
+      "kind": "regulator"
+    },
+    {
+      "title": "Persónuvernd ruling 2021101915 (2023): call recordings and sharing them with the police",
+      "url": "https://island.is/s/personuvernd/urskurdir-akvardanir-og-alit/hljodritun-simtala-og-midlun-theirra-til-logreglu",
+      "kind": "regulator"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

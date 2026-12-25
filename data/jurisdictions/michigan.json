@@ -1,0 +1,48 @@
+{
+  "slug": "michigan",
+  "name": "Michigan",
+  "kind": "us-state",
+  "code": "MI",
+  "region": "us",
+  "phoneConsent": "all-party",
+  "summary": "Get everyone's consent before you record. Michigan's eavesdropping law says all parties must consent. Courts have let a participant record without it, but the Michigan Supreme Court has not ruled, so this page uses the stricter reading.",
+  "phoneCalls": "Michigan's eavesdropping law (MCL 750.539c) makes it a felony to use a device to eavesdrop on a private conversation without the consent of all parties, whether you are present or not. Eavesdrop means overhearing or recording the private discourse of others. In Sullivan v. Gray (1982) the Michigan Court of Appeals held that a participant is not eavesdropping, and federal courts follow that reading.",
+  "business": "Announce the recording at the start of every call and get agreement; that satisfies both readings of the law. Do not hide recording devices in private places, which is a separate felony.",
+  "disclosure": "Consent of all parties is the safe standard. Announce the recording at the start; agreement, or the person staying on the line after a clear warning, is the usual way to show consent. A recorded yes is the strongest proof.",
+  "penalties": "Eavesdropping is a felony: up to 2 years in prison, a fine up to $2,000, or both. Victims can get a court order to stop it and sue for actual and punitive damages.",
+  "statuteRef": "MCL 750.539a and 750.539c",
+  "notes": [
+    "Courts let a participant record: the Michigan Court of Appeals in Sullivan v. Gray (1982), and the federal appeals court covering Michigan in Fisher v. Perron (2022). The law's text still says all parties must consent.",
+    "A federal trial court read the law as all-party in 2019, then reversed itself in 2021 (AFT Michigan v. Project Veritas). The Michigan Supreme Court declined to answer the question in May 2021.",
+    "No Michigan Supreme Court ruling was found, so this page uses the stricter all-party reading. Talk in public places, where no one expects privacy, falls outside the law."
+  ],
+  "sources": [
+    {
+      "title": "MCL 750.539c, Eavesdropping upon private conversation (Michigan Legislature)",
+      "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-750-539c",
+      "kind": "statute"
+    },
+    {
+      "title": "MCL 750.539a, Definitions (FindLaw)",
+      "url": "https://codes.findlaw.com/mi/chapter-750-michigan-penal-code/mi-comp-laws-750-539a/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Fisher v. Perron, 30 F.4th 289 (6th Cir. 2022)",
+      "url": "https://www.opn.ca6.uscourts.gov/opinions.pdf/22a0051p-06.pdf",
+      "kind": "court"
+    },
+    {
+      "title": "AFT Michigan v. Project Veritas, order of Nov. 8, 2021 (E.D. Mich., GovInfo)",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-mied-4_17-cv-13292/pdf/USCOURTS-mied-4_17-cv-13292-8.pdf",
+      "kind": "court"
+    },
+    {
+      "title": "RCFP Reporter's Recording Guide: Michigan",
+      "url": "https://www.rcfp.org/reporters-recording-guide/michigan/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "south-dakota",
+  "name": "South Dakota",
+  "kind": "us-state",
+  "code": "SD",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "You can record a call you take part in without asking the others. South Dakota's eavesdropping law only punishes outsiders who record without the consent of anyone in the conversation.",
+  "phoneCalls": "South Dakota Codified Laws section 23A-35A-20 makes it a felony for someone who is not a sender or receiver of a communication to listen in or record it with an eavesdropping device, without a sender's or receiver's consent. A participant who records is outside the offense. Federal law (18 U.S.C. 2511) also allows it, unless the purpose is a crime or a civil wrong.",
+  "business": "South Dakota sets no notice rule for a participant who records, and it has no general consumer privacy law. If the other person may be in an all-party state such as California or Washington, announce the recording and get consent.",
+  "disclosure": "As a participant, your own consent is enough. South Dakota requires no beep or announcement. For a call you are not part of, a sender or receiver of the communication must consent.",
+  "penalties": "Class 5 felony: up to 5 years in prison and a fine up to $10,000. South Dakota law gives no separate right to sue, but federal law (18 U.S.C. 2520) allows civil claims.",
+  "statuteRef": "SDCL 23A-35A-20",
+  "notes": [
+    "The South Dakota Supreme Court confirmed in State v. Braddock (1990) that one participant's consent takes a recording outside the wiretap ban.",
+    "In-person conversations follow the same rule where the speaker expects privacy. Hidden cameras and similar devices in private places are a separate misdemeanor (section 22-21-1).",
+    "Section 23A-35A-20 was last amended in 2017."
+  ],
+  "sources": [
+    {
+      "title": "South Dakota Codified Laws 23A-35A-20 (South Dakota Legislature)",
+      "url": "https://sdlegislature.gov/Statutes/23A-35A-20",
+      "kind": "statute"
+    },
+    {
+      "title": "South Dakota Codified Laws 22-6-1, felony penalties (South Dakota Legislature)",
+      "url": "https://sdlegislature.gov/api/Statutes/22-6-1.html",
+      "kind": "statute"
+    },
+    {
+      "title": "18 U.S.C. 2511, federal Wiretap Act (govinfo)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partI-chap119-sec2511.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: South Dakota recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/south-dakota/",
+      "kind": "secondary"
+    },
+    {
+      "title": "State data privacy laws overview (RecordingLaw, 2026)",
+      "url": "https://www.recordinglaw.com/us-laws/data-privacy-laws/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

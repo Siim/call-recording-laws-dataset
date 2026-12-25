@@ -1,0 +1,48 @@
+{
+  "slug": "new-hampshire",
+  "name": "New Hampshire",
+  "kind": "us-state",
+  "code": "NH",
+  "region": "us",
+  "phoneConsent": "all-party",
+  "summary": "Everyone on the call must consent before you record it. New Hampshire's wiretap law makes secret recording a crime even when you are on the call yourself.",
+  "phoneCalls": "New Hampshire's wiretapping and eavesdropping law (RSA 570-A:2) bans intercepting a telecommunication or private oral communication without the consent of all parties. A participant who records knowingly commits a misdemeanor under paragraph I-a. A participant who records wilfully, meaning with intentional or reckless disregard of whether it is lawful (Fischer v. Hooper, 1999), commits a class B felony, as State v. Clark (2024) confirmed.",
+  "business": "Ask everyone for consent at the start of the call, so the recording itself shows the yes. New Hampshire's Data Privacy Act (RSA 507-H, in force since January 1, 2025) covers businesses handling personal data of at least 35,000 consumers, or 10,000 if over 25% of revenue comes from selling data. The Attorney General enforces it, with penalties up to $10,000 per violation.",
+  "disclosure": "Consent can be implied when the circumstances show a person knew of the recording (State v. Locke, 1999), and courts weigh conduct, not just words (Fischer v. Hooper, 1999). An announcement followed by a clear yes is the safest proof.",
+  "penalties": "Knowing recording by a participant is a misdemeanor. Wilful interception is a class B felony: up to 7 years in prison and a fine up to $4,000. Civil damages: actual losses or $100 per day (minimum $1,000), plus punitive damages.",
+  "statuteRef": "RSA 570-A:2",
+  "notes": [
+    "Bills to allow one-party recording were killed in the House in 2024 (HB 1097) and again in February 2026 (HB 1508), so the all-party rule still applies.",
+    "In-person conversations are covered only when the speakers reasonably expect privacy. Recording a public speech or open talk in public needs no consent.",
+    "Under State v. Clark (2024), only felony-level recordings must be kept out of evidence; a participant's misdemeanor recording may still be used in court."
+  ],
+  "sources": [
+    {
+      "title": "New Hampshire RSA 570-A:2, Interception and disclosure of telecommunication or oral communications prohibited",
+      "url": "https://gc.nh.gov/rsa/html/lviii/570-a/570-a-2.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "State v. Clark, 2024 N.H. 64, New Hampshire Supreme Court",
+      "url": "https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2024-11/2024064clark.pdf",
+      "kind": "court"
+    },
+    {
+      "title": "New Hampshire Department of Justice: Data Privacy Act FAQ",
+      "url": "https://www.doj.nh.gov/sites/g/files/ehbemt721/files/inline-documents/sonh/data-privacy-faqs-revised_0.pdf",
+      "kind": "regulator"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: New Hampshire recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/new-hampshire/",
+      "kind": "secondary"
+    },
+    {
+      "title": "RecordingLaw.com: New Hampshire recording laws",
+      "url": "https://www.recordinglaw.com/party-two-party-consent-states/new-hampshire-recording-laws/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

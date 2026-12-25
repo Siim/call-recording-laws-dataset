@@ -1,0 +1,42 @@
+{
+  "slug": "delaware",
+  "name": "Delaware",
+  "kind": "us-state",
+  "code": "DE",
+  "region": "us",
+  "phoneConsent": "all-party",
+  "summary": "Treat Delaware as all-party: get everyone's consent before recording. Its wiretap law allows one-party recording, but its privacy law bans intercepting a phone message without all parties' consent.",
+  "phoneCalls": "Two Delaware statutes conflict. The wiretap law (Delaware Code title 11, section 2402) lets a party record, or anyone with one party's consent, unless the aim is a crime or a civil wrong. The violation of privacy law (section 1335) makes it a crime to intercept a phone message without the consent of all parties. Following the stricter law is the safe course.",
+  "business": "Announce the recording at the start of each call and get agreement. Businesses that handled data of at least 35,000 Delaware consumers (or 10,000 with over 20% of revenue from data sales) must follow the Delaware Personal Data Privacy Act: a privacy notice, purpose limits, and access and deletion rights.",
+  "disclosure": "The statutes do not say how consent must be given. Tell everyone at the start that you record and get a clear yes, ideally captured on the recording. Public places, where no one expects privacy, are not covered.",
+  "penalties": "Breaking the privacy law is a class A misdemeanor: up to 1 year in jail and a fine up to $2,300. Illegal wiretapping is a class E felony, fined up to $10,000. Wiretap victims can sue for at least $1,000.",
+  "statuteRef": "11 Del. C. 1335 and 2402",
+  "notes": [
+    "Sources split: the wiretap law is one-party, the privacy law all-party. A 1975 federal ruling (United States v. Vespe) let a participant record anyway, but no Delaware court ruling on the conflict was found, so the stricter rule is shown.",
+    "The Delaware Personal Data Privacy Act thresholds drop on 1 January 2027 to 10,000 consumers (or 5,000 with over 20% of revenue from data sales)."
+  ],
+  "sources": [
+    {
+      "title": "Delaware Code title 11, section 1335, Violation of privacy",
+      "url": "https://delcode.delaware.gov/title11/c005/sc07/index.html",
+      "kind": "statute"
+    },
+    {
+      "title": "Delaware Code title 11, chapter 24, subchapter I (sections 2401-2412), Interception of communications",
+      "url": "https://delcode.delaware.gov/title11/c024/sc01/index.html",
+      "kind": "statute"
+    },
+    {
+      "title": "Delaware Code title 6, chapter 12D, Delaware Personal Data Privacy Act",
+      "url": "https://delcode.delaware.gov/title6/c012d/index.html",
+      "kind": "statute"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Delaware recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/delaware/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

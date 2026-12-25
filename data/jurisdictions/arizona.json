@@ -1,0 +1,46 @@
+{
+  "slug": "arizona",
+  "name": "Arizona",
+  "kind": "us-state",
+  "code": "AZ",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "One person on the call can record it, and that can be you. Arizona only makes it a crime to intercept a call when no participant has agreed.",
+  "phoneCalls": "Arizona's interception law (Arizona Revised Statutes 13-3005) makes it a felony to intercept a phone or electronic communication you are not part of. Section 13-3012 exempts any interception made with the consent of a party to the communication. So a participant may record without telling the others. Federal law (18 U.S.C. 2511) follows the same one-party rule.",
+  "business": "Arizona's recording law does not require a beep or announcement when you or your staff take part in the call. To record calls the business is not on, get one participant's agreement first. If the other person is in an all-party state such as California, that state's stricter rule can apply, so announce the recording on those calls.",
+  "disclosure": "Your own consent as a participant is enough. Arizona law needs no announcement or beep. For in-person talks, consent from anyone present is enough. When the other side is in an all-party state, say at the start that you record.",
+  "penalties": "Unlawful interception is a class 5 felony; for a first offense the prison range is 6 months to 2.5 years. Victims can sue for the greater of actual damages plus profits, $100 a day, or $10,000, plus punitive damages.",
+  "statuteRef": "Ariz. Rev. Stat. 13-3005 and 13-3012",
+  "notes": [
+    "If the other person is in an all-party state such as California, that state's law can apply to your call (Kearney v. Salomon Smith Barney, California Supreme Court, 2006)."
+  ],
+  "sources": [
+    {
+      "title": "Arizona Revised Statutes 13-3005, Interception of wire, electronic and oral communications",
+      "url": "https://www.azleg.gov/ars/13/03005.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Arizona Revised Statutes 13-3012, Exemptions",
+      "url": "https://www.azleg.gov/ars/13/03012.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Arizona Revised Statutes 12-731, Civil action for unlawful interception",
+      "url": "https://www.azleg.gov/ars/12/00731.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Arizona Revised Statutes 13-702, Sentencing for first-time felony offenders",
+      "url": "https://www.azleg.gov/ars/13/00702.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Wikipedia: Telephone call recording laws",
+      "url": "https://en.wikipedia.org/wiki/Telephone_call_recording_laws",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

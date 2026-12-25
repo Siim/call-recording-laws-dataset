@@ -1,0 +1,48 @@
+{
+  "slug": "texas",
+  "name": "Texas",
+  "kind": "us-state",
+  "code": "TX",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "You can record a call you take part in without asking the others. In Texas, intercepting a call you are not part of, without a participant's consent, is a second-degree felony.",
+  "phoneCalls": "Texas Penal Code section 16.02 makes it a crime to intercept a call or other electronic communication. The law gives a defense if you are a party to the call, or if one party gave prior consent and the aim was not an unlawful act. The civil law (Civil Practice and Remedies Code chapter 123) also counts only interceptions without any party's consent.",
+  "business": "Texas sets no notice rule for a participant who records. The Texas Data Privacy and Security Act (since July 2024) gives consumers rights over their personal data, but small businesses as defined by the federal Small Business Administration are generally exempt. If the other person may be in an all-party state such as California or Washington, announce the recording and get consent.",
+  "disclosure": "As a participant, your own consent is enough. Texas requires no beep or announcement. For a call you are not part of, one participant must consent before the call is intercepted.",
+  "penalties": "A second-degree felony: 2-20 years in prison and a fine up to $10,000. Victims can sue for $10,000 per occurrence, actual damages above that, punitive damages and legal fees (Civil Practice and Remedies Code 123.004).",
+  "statuteRef": "Tex. Penal Code 16.02",
+  "notes": [
+    "In-person conversations follow the same one-party rule where the speaker expects privacy. Talk in open public places can be recorded.",
+    "A Texas appeals court applied the rule to a cellphone recording made with a participant's consent (Wesley v. State, 2016).",
+    "No amendment to section 16.02 was found for 2023 to 2026. One legal guide says it was last changed in 2017."
+  ],
+  "sources": [
+    {
+      "title": "Texas Penal Code, Chapter 16 (Texas Legislature)",
+      "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.16.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Texas Data Privacy and Security Act (Texas Attorney General)",
+      "url": "https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint/consumer-privacy-rights/texas-data-privacy-and-security-act",
+      "kind": "regulator"
+    },
+    {
+      "title": "Tex. Penal Code 16.02, FindLaw copy current to January 2026",
+      "url": "https://codes.findlaw.com/tx/penal-code/penal-sect-16-02.html",
+      "kind": "secondary"
+    },
+    {
+      "title": "Tex. Civ. Prac. and Rem. Code 123.004, damages (FindLaw)",
+      "url": "https://codes.findlaw.com/tx/civil-practice-and-remedies-code/civ-prac-rem-sect-123-004/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Texas recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/texas/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

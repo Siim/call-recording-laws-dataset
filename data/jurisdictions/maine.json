@@ -1,0 +1,47 @@
+{
+  "slug": "maine",
+  "name": "Maine",
+  "kind": "us-state",
+  "code": "ME",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "You may record a call you take part in without the other person's consent. Maine's interception law does not apply to the sender or receiver of a communication, or to anyone they authorize in advance.",
+  "phoneCalls": "Maine's interception law (15 M.R.S. 709 and 710) makes intercepting a wire or oral communication a Class C crime. The definition of intercept excludes the sender or receiver and a person given prior authority by either of them, so a participant may record a call. Federal law (18 U.S.C. 2511) is also one-party.",
+  "business": "No notice is needed when your own staff take part in the call. Announce the recording when you call people in all-party states, since the stricter law may apply. Never install a recording device in a private place, such as a changing room or bathroom, without the consent of everyone entitled to privacy there.",
+  "disclosure": "Your own consent as a participant is enough in Maine. For calls with people in stricter states, say at the start that you record; a person who is warned and keeps talking is generally treated as consenting.",
+  "penalties": "Interception is a Class C crime: up to 5 years in prison and a fine up to $5,000. Victims can sue for actual damages of at least $100 for each day of violation, plus legal fees.",
+  "statuteRef": "15 M.R.S. 709 and 710",
+  "notes": [
+    "In-person talks follow the same rule. A person within normal hearing range is not intercepting, and talk with no expectation of privacy is not protected.",
+    "The one-party definition of intercept has not changed since 1979. Section 710 received only a technical correction in 2023."
+  ],
+  "sources": [
+    {
+      "title": "15 M.R.S. 709, Definitions (Maine Legislature)",
+      "url": "https://legislature.maine.gov/statutes/15/title15sec709.html",
+      "kind": "statute"
+    },
+    {
+      "title": "15 M.R.S. 710, Offenses (Maine Legislature)",
+      "url": "https://legislature.maine.gov/statutes/15/title15sec710.html",
+      "kind": "statute"
+    },
+    {
+      "title": "17-A M.R.S. 511, Violation of privacy (Maine Legislature)",
+      "url": "https://legislature.maine.gov/statutes/17-A/title17-Asec511.html",
+      "kind": "statute"
+    },
+    {
+      "title": "RCFP Reporter's Recording Guide: Maine",
+      "url": "https://www.rcfp.org/reporters-recording-guide/maine/",
+      "kind": "secondary"
+    },
+    {
+      "title": "RCFP: Introduction to the Reporter's Recording Guide",
+      "url": "https://www.rcfp.org/introduction-to-reporters-recording-guide/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

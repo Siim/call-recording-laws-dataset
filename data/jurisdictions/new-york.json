@@ -1,0 +1,47 @@
+{
+  "slug": "new-york",
+  "name": "New York",
+  "kind": "us-state",
+  "code": "NY",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "One-party consent: you may record a call you take part in without telling the others. New York's eavesdropping law only punishes recording by someone who is not a party and has no party's consent.",
+  "phoneCalls": "New York's eavesdropping law (Penal Law 250.00 and 250.05) defines wiretapping as recording a telephone call by someone other than a sender or receiver, without the consent of either. Recording an electronic communication without the consent of the sender or intended receiver is also eavesdropping. A participant's own recording is therefore lawful, and courts apply this to mobile and cordless phones.",
+  "business": "New York law requires no announcement, but announce when the other person may be in an all-party state. Employers that monitor staff phone calls, email or internet use must give written notice at hiring, get an acknowledgment and post a notice (Civil Rights Law 52-c, since May 2022). New York has no general consumer privacy law as of 2026.",
+  "disclosure": "Your own consent as a party is enough; no beep or announcement is required. For in-person talk, conversations that bystanders can easily overhear carry no expectation of privacy (McLaughlin v. McLaughlin, 2013).",
+  "penalties": "Eavesdropping is a class E felony: up to 4 years in prison and a fine up to $5,000 or twice the gain. The eavesdropping law gives no right to sue, but federal law (18 U.S.C. 2520) does.",
+  "statuteRef": "N.Y. Penal Law 250.00 and 250.05",
+  "notes": [
+    "Bills to require all-party consent (S.5070 and S.5077, 2025-2026 session) sit in the Senate Codes Committee. Similar bills have failed in every session since 2018.",
+    "Calling someone in an all-party state such as California? Their law may apply. California's Supreme Court applied its all-party rule to calls a broker recorded in Georgia (Kearney v. Salomon Smith Barney, 2006)."
+  ],
+  "sources": [
+    {
+      "title": "New York Penal Law 250.00, Eavesdropping and video surveillance: definitions",
+      "url": "https://www.nysenate.gov/legislation/laws/PEN/250.00",
+      "kind": "statute"
+    },
+    {
+      "title": "New York Penal Law 250.05, Eavesdropping",
+      "url": "https://www.nysenate.gov/legislation/laws/PEN/250.05",
+      "kind": "statute"
+    },
+    {
+      "title": "New York Civil Rights Law 52-c, Employers engaged in electronic monitoring",
+      "url": "https://www.nysenate.gov/legislation/laws/CVR/52-C*2",
+      "kind": "statute"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: New York recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/new-york/",
+      "kind": "secondary"
+    },
+    {
+      "title": "RecordingLaw.com: New York recording laws",
+      "url": "https://www.recordinglaw.com/united-states-recording-laws/one-party-consent-states/new-york-recording-laws/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

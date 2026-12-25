@@ -1,0 +1,46 @@
+{
+  "slug": "arkansas",
+  "name": "Arkansas",
+  "kind": "us-state",
+  "code": "AR",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "One person on the call can record it, and that can be you. Arkansas only bans recording a call when no participant has agreed beforehand.",
+  "phoneCalls": "Arkansas Code 5-60-120 makes it unlawful to intercept a wire, landline, phone or wireless communication and record it, unless you are a party to it or one party gave prior consent. A participant may record without telling anyone. The same rule covers in-person conversations. Federal law (18 U.S.C. 2511) is also one-party.",
+  "business": "Arkansas's recording law does not require a beep or announcement when you or your staff take part in the call. To record calls the business is not on, get one participant's agreement first. Possessing an illegally made recording can also be an offense, so do not keep one. Tell callers in all-party states such as California at the start.",
+  "disclosure": "Your own consent as a participant is enough. Arkansas law needs no announcement or beep. Courts may also infer consent from conduct, for example when someone knows a talk is being taped and does not object.",
+  "penalties": "Unlawful interception, recording or possession is a Class A misdemeanor: up to 1 year in jail and a fine up to $2,500. The statute gives no civil claim, but federal law does.",
+  "statuteRef": "Ark. Code 5-60-120",
+  "notes": [
+    "If the other person is in an all-party state such as California, that state's law can apply to your call (Kearney v. Salomon Smith Barney, California Supreme Court, 2006)."
+  ],
+  "sources": [
+    {
+      "title": "Arkansas Act 1773 of 2001 (House Bill 2594), amending Arkansas Code 5-60-120",
+      "url": "https://arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2001%2FPublic%2F&file=1773.pdf&ddBienniumSession=2001%2FR",
+      "kind": "statute"
+    },
+    {
+      "title": "18 U.S.C. 2511, federal Wiretap Act (US Code on govinfo.gov)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partI-chap119-sec2511.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Arkansas Code 5-60-120, Interception and recording (FindLaw)",
+      "url": "https://codes.findlaw.com/ar/title-5-criminal-offenses/ar-code-sect-5-60-120/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Arkansas recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/arkansas/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Wikipedia: Telephone call recording laws",
+      "url": "https://en.wikipedia.org/wiki/Telephone_call_recording_laws",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

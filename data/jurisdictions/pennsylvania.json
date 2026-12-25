@@ -1,0 +1,43 @@
+{
+  "slug": "pennsylvania",
+  "name": "Pennsylvania",
+  "kind": "us-state",
+  "code": "PA",
+  "region": "us",
+  "phoneConsent": "all-party",
+  "summary": "Everyone on the call must consent before you record it. Pennsylvania's Wiretap Act treats a secret recording as a felony, even when you are one of the people talking.",
+  "phoneCalls": "Pennsylvania's Wiretapping and Electronic Surveillance Control Act (18 Pa.C.S. 5703 and 5704(4)) makes intercepting a wire, electronic or oral communication a third-degree felony unless all parties have given prior consent. For phone calls this applies whether or not anyone expected privacy (Commonwealth v. Deck, 2008). Pennsylvania callers must follow it even when the other person is in a one-party state.",
+  "business": "Get everyone's consent at the start of each call. One narrow exception: staff doing telephone marketing or customer service may record with one party's consent, only for training, quality control or monitoring, and must destroy recordings within a year unless another law requires keeping them. Pennsylvania has no general consumer privacy law; House Bill 78 passed the House in October 2025 but was not law by October 2026.",
+  "disclosure": "Consent can be implied when a person knew or should have known the call was recorded (Commonwealth v. Byrd, 2020), so staying on the line after a clear announcement can count. An explicit yes is safer. Stop recording if anyone refuses.",
+  "penalties": "A third-degree felony: up to 7 years in prison and a fine up to $15,000. A person recorded unlawfully can sue for actual damages or $100 per day (at least $1,000), plus punitive damages and legal fees.",
+  "statuteRef": "18 Pa.C.S. 5703 and 5704",
+  "notes": [
+    "Since February 2024 (Act 53 of 2023), a person receiving a telemarketing call or robocall may record it without telling the caller, but only to enforce telemarketing and consumer protection laws.",
+    "In-person conversations need everyone's consent only where people reasonably expect privacy. A talk easily overheard in a busy public place may not be protected.",
+    "Texts, emails and chats are different: a participant may keep them, because people writing online know their messages are recorded (Commonwealth v. Cruttenden, 2012)."
+  ],
+  "sources": [
+    {
+      "title": "18 Pa.C.S. 5704, Exceptions to prohibition of interception and disclosure of communications",
+      "url": "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/18/00.057.004.000..HTM",
+      "kind": "statute"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Pennsylvania recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/pennsylvania/",
+      "kind": "secondary"
+    },
+    {
+      "title": "RecordingLaw.com: Pennsylvania recording laws",
+      "url": "https://www.recordinglaw.com/party-two-party-consent-states/pennsylvania-recording-laws/",
+      "kind": "secondary"
+    },
+    {
+      "title": "RecordingLaw.com: Pennsylvania data privacy laws",
+      "url": "https://www.recordinglaw.com/us-laws/data-privacy-laws/pennsylvania-data-privacy-laws/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

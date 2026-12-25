@@ -1,0 +1,55 @@
+{
+  "slug": "italy",
+  "name": "Italy",
+  "kind": "country",
+  "code": "IT",
+  "region": "eu",
+  "phoneConsent": "one-party",
+  "summary": "You may record a call you take part in without telling the other person. Italy's Court of Cassation treats such a recording as a lawful document, not an interception, but a business must still give GDPR notice.",
+  "phoneCalls": "Article 617 of the Criminal Code punishes fraudulently learning the content of phone calls between other people or not addressed to you. A participant is outside that offence. The Court of Cassation has repeatedly held that a participant's recording, even made secretly, is not an interception but documentary evidence (for example, Section II no. 16886/2007 and Section I no. 6297/2010).",
+  "business": "A business that records calls processes personal data, so the GDPR applies. Give the basic information notice (informativa) at the start: who is recording and why. Retention, rights and other details can follow by email or a link. Record only for a clear purpose, such as proof of an agreement, and delete recordings when that purpose ends.",
+  "disclosure": "A private participant needs no notice or consent to record. A business must give the GDPR notice: a short announcement of the recording and its purpose at the start of the call, with a link to the full privacy notice.",
+  "penalties": "Fraudulently learning, interrupting or blocking other people's calls: 18 months to 5 years in prison, or 3 to 8 years in aggravated cases (Criminal Code 617). GDPR breaches: fines up to €20 million or 4% of worldwide turnover.",
+  "statuteRef": "Codice penale art. 617; Cassazione case law",
+  "openers": [
+    {
+      "lang": "it",
+      "language": "Italian",
+      "text": "Prima di iniziare: registro le mie chiamate per poter prendere appunti precisi. Le va bene?"
+    }
+  ],
+  "notes": [
+    "Making a recording and sharing it are separate questions: data protection rules still govern how a recording is used or passed on, even when making it was lawful.",
+    "Recent rulings keep the same line. In 2025 (Section V, no. 27569/2025) the Court confirmed that recordings of in-person talks by people entitled to be present are documentary evidence.",
+    "Article 617 was last amended by Law no. 238 of 23 December 2021, which raised both its penalties from 1 February 2022. Prosecution still normally needs a complaint from the victim."
+  ],
+  "sources": [
+    {
+      "title": "Codice penale, art. 617 (Normattiva)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1930-10-19;1398~art617",
+      "kind": "statute"
+    },
+    {
+      "title": "Brocardi: Codice penale art. 617 with notes",
+      "url": "https://www.brocardi.it/codice-penale/libro-secondo/titolo-xii/capo-iii/sezione-v/art617.html",
+      "kind": "secondary"
+    },
+    {
+      "title": "Brocardi: Codice di procedura penale art. 234 with Cassazione rulings on recordings by a participant",
+      "url": "https://www.brocardi.it/codice-di-procedura-penale/libro-terzo/titolo-ii/capo-vii/art234.html",
+      "kind": "secondary"
+    },
+    {
+      "title": "Garante per la protezione dei dati personali: Informativa",
+      "url": "https://www.garanteprivacy.it/temi/informativa",
+      "kind": "regulator"
+    },
+    {
+      "title": "GDPR Article 83 (administrative fines)",
+      "url": "https://gdpr-info.eu/art-83-gdpr/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

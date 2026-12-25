@@ -1,0 +1,47 @@
+{
+  "slug": "oklahoma",
+  "name": "Oklahoma",
+  "kind": "us-state",
+  "code": "OK",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "One-party consent: you may record a call you take part in without telling the others. Oklahoma's Security of Communications Act allows it unless the recording is made to commit a crime.",
+  "phoneCalls": "Oklahoma's Security of Communications Act (13 O.S. 176.3 and 176.4) makes willful interception of a wire, oral or electronic communication a felony. Section 176.4(5) says it is not unlawful to intercept a communication you are a party to, or where one party has given prior consent, unless the purpose is to commit a criminal act. Federal law (18 U.S.C. 2511(2)(d)) is also one-party.",
+  "business": "Oklahoma law requires no announcement, but announce on calls with people in all-party states. The Oklahoma Consumer Data Privacy Act, signed in March 2026, takes effect on January 1, 2027. It will cover businesses handling personal data of 100,000 Oklahoma consumers, or 25,000 if over half their revenue comes from selling data.",
+  "disclosure": "Your own consent as a party is enough; no beep or announcement is required. In-person talk is protected only where the speaker expects privacy and the circumstances justify it.",
+  "penalties": "A Class D1 felony since 2026: a fine of at least $5,000, up to 5 years in prison for a first offense, or both. Unlawful recordings cannot be used as evidence, and the state act gives no right to sue.",
+  "statuteRef": "13 O.S. 176.3 and 176.4",
+  "notes": [
+    "Calling someone in an all-party state such as California? Their law may apply. California's Supreme Court applied its all-party rule to calls a broker recorded in Georgia (Kearney v. Salomon Smith Barney, 2006).",
+    "Oklahoma's exception is lost only for a criminal purpose. Federal law also excludes recordings made to commit a tort, so a recording made to harm someone can still break federal law."
+  ],
+  "sources": [
+    {
+      "title": "Oklahoma Statutes Title 13, Security of Communications Act (Oklahoma Senate)",
+      "url": "https://oksenate.gov/sites/default/files/2019-12/os13.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "13 O.S. 176.4, Acts not prohibited (Justia, 2024)",
+      "url": "https://law.justia.com/codes/oklahoma/title-13/section-13-176-4/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Oklahoma recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/oklahoma/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Hunton: Oklahoma enacts comprehensive consumer privacy law",
+      "url": "https://www.hunton.com/privacy-and-cybersecurity-law-blog/oklahoma-enacts-comprehensive-consumer-privacy-law",
+      "kind": "secondary"
+    },
+    {
+      "title": "Kearney v. Salomon Smith Barney, California Supreme Court (2006)",
+      "url": "https://caselaw.findlaw.com/court/ca-supreme-court/1099204.html",
+      "kind": "court"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

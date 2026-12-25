@@ -1,0 +1,55 @@
+{
+  "slug": "slovakia",
+  "name": "Slovakia",
+  "kind": "country",
+  "code": "SK",
+  "region": "eu",
+  "phoneConsent": "all-party",
+  "summary": "Ask everyone on the call before you record it. Slovakia's Civil Code allows sound recordings of a person only with their consent, and sharing a secret recording that causes serious harm is a crime.",
+  "phoneCalls": "The Civil Code (section 12) says sound recordings of a person or of their personal expressions may be made or used only with that person's consent. The Criminal Code (section 377) punishes recording privately spoken words without authorization when the recording is then shared or used and causes serious harm to someone's rights. Recording alone is not a crime, but it breaches personality rights.",
+  "business": "GDPR and Slovakia's Personal Data Protection Act (No. 18/2018) apply. Tell callers at the start of the call that it is recorded, why, and where to find full details. Choose a legal basis: the data protection office says most firms use consent, but recording without consent is possible if every duty is met, above all transparency. Set a retention period and delete recordings when it ends.",
+  "disclosure": "Announce at the start of the call, before recording begins, that the call is recorded and why. If you rely on consent, get an active yes: in call-centre inspections the data protection office found that a notice given while recording was already running is not consent.",
+  "penalties": "Criminal Code section 377: up to 2 years in prison, or up to 5 years in aggravated cases. The recorded person can sue to stop the use and get compensation (Civil Code section 13). GDPR fines apply to businesses.",
+  "statuteRef": "Občiansky zákonník § 12; Trestný zákon § 377",
+  "openers": [
+    {
+      "lang": "sk",
+      "language": "Slovak",
+      "text": "Skôr než začneme: svoje hovory nahrávam, aby boli moje poznámky presné. Súhlasíte s tým?"
+    }
+  ],
+  "notes": [
+    "Criminal law alone would let a participant record for personal use, because section 377 needs sharing or use plus serious harm. The stricter Civil Code consent rule is shown here.",
+    "Sources disagree. One regional court treated taking part in a phone call as implied consent to its recording, while a Police Academy author doubts consent can be read that broadly.",
+    "Section 377 was checked in the Criminal Code in force from 18 August 2026, and section 12 in the Civil Code in force from 31 July 2026. Neither rule has changed recently."
+  ],
+  "sources": [
+    {
+      "title": "Trestný zákon 300/2005 Z. z., version in force from 18 August 2026 (Slov-Lex)",
+      "url": "https://static.slov-lex.sk/pdf/SK/ZZ/2005/300/ZZ_2005_300_20260818.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "Občiansky zákonník 40/1964 Zb., version in force from 31 July 2026 (Slov-Lex)",
+      "url": "https://static.slov-lex.sk/pdf/SK/ZZ/1964/40/ZZ_1964_40_20260731.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "Úrad na ochranu osobných údajov SR: interview with the chairwoman, including call recording and consent",
+      "url": "https://dataprotection.gov.sk/sk/aktuality/rozhovor-predsednicky-uradu-ochrane-osobnych-udajov-ich-vyzname-pravidlach-ci-nastrahach-praxi.html",
+      "kind": "regulator"
+    },
+    {
+      "title": "Úrad na ochranu osobných údajov SR: report for 2015 and 2016 (call-centre recording inspections)",
+      "url": "https://dataprotection.gov.sk/files/annual-reports/sprava-stave-ochrany-osobnych-udajov-za-roky-2015-2016.pdf",
+      "kind": "regulator"
+    },
+    {
+      "title": "Hrdličková: use of private recordings in criminal proceedings (Akadémia Policajného zboru)",
+      "url": "https://www.akademiapz.sk/sites/default/files/2022-08/007%20HRDLI%C4%8CKOV%C3%81_EDITED.pdf",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

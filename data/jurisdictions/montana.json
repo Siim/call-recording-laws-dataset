@@ -1,0 +1,43 @@
+{
+  "slug": "montana",
+  "name": "Montana",
+  "kind": "us-state",
+  "code": "MT",
+  "region": "us",
+  "phoneConsent": "all-party",
+  "summary": "Everyone on the call must know it is being recorded. Montana's law requires a warning, not permission: once anyone on the call says it is recorded, either side may record.",
+  "phoneCalls": "Montana's privacy in communications law (Mont. Code Ann. 45-8-213) makes it an offense to record a conversation with a hidden device without the knowledge of all parties, and to intercept an electronic communication. Both bans fall away once the other people are warned. The law speaks of knowledge, not consent, so a clear warning at the start of the call is enough.",
+  "business": "Warn everyone at the start of every call, on calls you make and calls you receive. Montana's Consumer Data Privacy Act applies to businesses that handle personal data of 25,000 or more Montana consumers, or 15,000 if over 25% of revenue comes from selling data. Since October 2025 the Attorney General can seek up to $7,500 per violation, with no cure period.",
+  "disclosure": "A clear warning is enough. The statute says that if one person gives the warning, either party may record. In State v. DuBray (2003) the Montana Supreme Court held that telling inmates their calls might be recorded was an adequate warning. Agreement is not required.",
+  "penalties": "A misdemeanor: a fine of up to $500, up to 6 months in county jail, or both. The statute itself creates no private right to sue for damages.",
+  "statuteRef": "Mont. Code Ann. 45-8-213",
+  "notes": [
+    "Because Montana asks for knowledge rather than consent, guides label it differently: some call it all-party, others say it fits neither group. The safe reading is that everyone on the call must be told.",
+    "The ban targets recording with a hidden device, and it covers in-person talk too. Recording openly in public, where nobody expects privacy, falls outside it.",
+    "The section was last amended in 2025 (House Bill 514), but that change covered intimate images. The recording and warning rules stayed the same."
+  ],
+  "sources": [
+    {
+      "title": "Montana Code Annotated 45-8-213, Privacy in communications (2025 MCA)",
+      "url": "https://mca.legmt.gov/bills/mca/title_0450/chapter_0080/part_0020/section_0130/0450-0080-0020-0130.html",
+      "kind": "statute"
+    },
+    {
+      "title": "Montana Code Annotated 30-14-2803, Consumer Data Privacy Act applicability",
+      "url": "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/section_0030/0300-0140-0280-0030.html",
+      "kind": "statute"
+    },
+    {
+      "title": "Montana Code Annotated 30-14-2820, Consumer Data Privacy Act civil penalty",
+      "url": "https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/section_0200/0300-0140-0280-0200.html",
+      "kind": "statute"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Montana recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/montana/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

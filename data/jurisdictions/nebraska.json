@@ -1,0 +1,46 @@
+{
+  "slug": "nebraska",
+  "name": "Nebraska",
+  "kind": "us-state",
+  "code": "NE",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "One-party consent: you may record a call you take part in without telling the others. Nebraska law allows it unless the recording is made to commit a crime or a civil wrong.",
+  "phoneCalls": "Nebraska's law on intercepting communications (Neb. Rev. Stat. 86-290) makes intercepting a wire, electronic or oral communication a felony, but not when you are a party to it or one party has given prior consent. That exception is lost if the purpose is to commit a crime or a civil wrong (a tort). Federal law (18 U.S.C. 2511(2)(d)) sets the same one-party rule.",
+  "business": "Nebraska law requires no announcement, but announce on calls with people in all-party states. The Nebraska Data Privacy Act (in force since January 1, 2025) applies to businesses that process personal data and are not small businesses under the federal Small Business Act. It has no customer-count threshold. The Attorney General enforces it, with penalties up to $7,500 per violation.",
+  "disclosure": "Your own consent as a participant is enough; Nebraska law asks for no beep or announcement. Consent does not protect a recording made to commit a crime or a civil wrong. In-person talk is protected only where the speaker reasonably expects privacy.",
+  "penalties": "A Class IV felony: up to 2 years in prison, a fine up to $10,000, or both. A person recorded unlawfully can sue for the largest of actual damages, $100 per day, or $10,000, plus legal fees.",
+  "statuteRef": "Neb. Rev. Stat. 86-290",
+  "notes": [
+    "Calling someone in an all-party state such as California? Their law may apply. California's Supreme Court applied its all-party rule to calls a broker recorded in Georgia (Kearney v. Salomon Smith Barney, 2006)."
+  ],
+  "sources": [
+    {
+      "title": "Nebraska Revised Statutes 86-290, Nebraska Legislature",
+      "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=86-290",
+      "kind": "statute"
+    },
+    {
+      "title": "Nebraska Attorney General: Data Privacy Act",
+      "url": "https://protectthegoodlife.nebraska.gov/data-privacy-homepage",
+      "kind": "regulator"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Nebraska recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/nebraska/",
+      "kind": "secondary"
+    },
+    {
+      "title": "18 U.S.C. 2511, federal Wiretap Act (Cornell LII)",
+      "url": "https://www.law.cornell.edu/uscode/text/18/2511",
+      "kind": "statute"
+    },
+    {
+      "title": "Kearney v. Salomon Smith Barney, California Supreme Court (2006)",
+      "url": "https://caselaw.findlaw.com/court/ca-supreme-court/1099204.html",
+      "kind": "court"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

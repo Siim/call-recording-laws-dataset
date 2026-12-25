@@ -1,0 +1,49 @@
+{
+  "slug": "nevada",
+  "name": "Nevada",
+  "kind": "us-state",
+  "code": "NV",
+  "region": "us",
+  "phoneConsent": "all-party",
+  "inPersonConsent": "one-party",
+  "summary": "Everyone on a phone call must agree before you record it. Nevada's Supreme Court reads the wiretap law that way. In-person conversations are different: one participant's consent is enough.",
+  "phoneCalls": "Nevada's law on intercepting wire communications (NRS 200.620) bans interception unless one party consents and there is also an emergency in which a court order is impractical. In Lane v. Allstate (1998) the Nevada Supreme Court held that outside an emergency all parties must consent, even when a participant does the recording. Treat mobile and internet calls the same way.",
+  "inPerson": "NRS 200.650 bans secretly recording a private conversation unless one of the people in it authorizes it. So a participant may record a face-to-face conversation without telling the others. Talk in public, where nobody can reasonably expect privacy, is not protected.",
+  "business": "Get everyone's agreement before recording, on calls you make and calls you receive. A recorded notice helps, but a clear yes is safer, and stop if anyone objects. Nevada has no general consumer privacy law; its online privacy law (NRS 603A) makes operators of commercial websites post a privacy notice and honor requests to stop selling personal data.",
+  "disclosure": "A clear yes from each person is the safe standard. Staying on the line after a recording notice may count as implied consent, but that is less certain than an explicit yes. Recording after someone objects breaks the law.",
+  "penalties": "A category D felony: 1 to 4 years in prison and a possible fine of up to $5,000. A person recorded can sue for actual damages or $100 per day (at least $1,000), plus punitive damages and legal fees.",
+  "statuteRef": "NRS 200.620 and 200.650",
+  "notes": [
+    "Lane was a split decision: only three justices agreed on the reading. It has not been overruled and the statute has not been amended to undo it, so guides treat all-party consent as the rule for calls.",
+    "In Ditech Financial v. Buckles (2017) the Nevada Supreme Court said the statute does not reach recordings made outside Nevada, because an interception happens where it is made."
+  ],
+  "sources": [
+    {
+      "title": "Nevada Revised Statutes chapter 200 (NRS 200.610 to 200.690), Nevada Legislature",
+      "url": "https://www.leg.state.nv.us/NRS/NRS-200.html",
+      "kind": "statute"
+    },
+    {
+      "title": "Lane v. Allstate Insurance Co., Nevada Supreme Court (1998)",
+      "url": "https://caselaw.findlaw.com/court/nv-supreme-court/1091302.html",
+      "kind": "court"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Nevada recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/nevada/",
+      "kind": "secondary"
+    },
+    {
+      "title": "RecordingLaw.com: Nevada phone call recording laws",
+      "url": "https://www.recordinglaw.com/united-states-recording-laws/one-party-consent-states/nevada-recording-laws/phone-calls/",
+      "kind": "secondary"
+    },
+    {
+      "title": "RecordingLaw.com: Nevada data privacy laws",
+      "url": "https://www.recordinglaw.com/us-laws/data-privacy-laws/nevada-data-privacy-laws/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

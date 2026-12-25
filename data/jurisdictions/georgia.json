@@ -1,0 +1,47 @@
+{
+  "slug": "georgia",
+  "name": "Georgia",
+  "kind": "us-state",
+  "code": "GA",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "One person on the call can record it, and that can be you. Georgia's one-party rule covers sound only: secretly filming people in a private place needs everyone's consent.",
+  "phoneCalls": "Official Code of Georgia 16-11-62 bans secret eavesdropping and surveillance, but section 16-11-66(a) says it does not stop a person from intercepting a wire, oral or electronic communication when that person is a party or one party gave prior consent. The Georgia Supreme Court confirmed in State v. Cohen (2017) that this covers sound, not video.",
+  "business": "Georgia's recording law does not require a beep or announcement when you or your staff take part in the call. To record calls the business is not on, get one participant's agreement first. Filming people in a private place, out of public view, needs everyone's consent. Tell callers in all-party states such as California at the start.",
+  "disclosure": "Your own consent as a participant is enough for audio, with no announcement needed. Courts have found consent implied where callers were told calls are recorded, as with jail phone systems. For video in private places, every person filmed must agree.",
+  "penalties": "Violations are felonies: 1-5 years in prison, a fine up to $10,000, or both. The statutes list no civil damages, but a federal court has said people recorded without any consent can sue.",
+  "statuteRef": "O.C.G.A. 16-11-62 and 16-11-66",
+  "notes": [
+    "The all-party rule applies only to video or photos of people in a private place out of public view (16-11-62(2)). For sound, including calls, one party's consent is enough.",
+    "If the other person is in an all-party state such as California, that state's law can apply to your call (Kearney v. Salomon Smith Barney, California Supreme Court, 2006)."
+  ],
+  "sources": [
+    {
+      "title": "Supreme Court of Georgia: State v. Cohen, S17A1265 (2 November 2017)",
+      "url": "https://www.gasupreme.us/wp-content/uploads/2017/11/s17a1265.pdf",
+      "kind": "court"
+    },
+    {
+      "title": "18 U.S.C. 2511, federal Wiretap Act (US Code on govinfo.gov)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partI-chap119-sec2511.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Georgia Code 16-11-66, Interception by a party to the communication (Justia, 2025)",
+      "url": "https://law.justia.com/codes/georgia/title-16/chapter-11/article-3/part-1/section-16-11-66/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Georgia recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/georgia/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Wikipedia: Telephone call recording laws",
+      "url": "https://en.wikipedia.org/wiki/Telephone_call_recording_laws",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

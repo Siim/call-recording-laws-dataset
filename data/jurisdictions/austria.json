@@ -1,0 +1,54 @@
+{
+  "slug": "austria",
+  "name": "Austria",
+  "kind": "country",
+  "code": "AT",
+  "region": "eu",
+  "phoneConsent": "all-party",
+  "summary": "Get everyone's agreement before you record. Recording your own call is not a crime in Austria, but the Supreme Court treats a secret recording as unlawful under civil law, and sharing it without consent is a crime.",
+  "phoneCalls": "Section 120 of the Criminal Code (StGB) punishes using a recording or listening device to capture statements not meant for you. It also punishes giving a recording of someone's non-public words to a third party, or publishing it, without the speaker's consent. Civil law goes further: the Supreme Court (OGH) holds that secretly recording a business talk or phone call violates the speaker's right to their own words.",
+  "business": "The GDPR and the Austrian Data Protection Act apply. In 2026 the Federal Administrative Court (BVwG) confirmed that recording callers without prior, informed and active consent breached their right to secrecy. A legitimate interest in quality control did not justify recording, because less intrusive options existed. A general legal duty to ensure quality was not a duty to record.",
+  "disclosure": "Ask at the start and record only after a clear yes. In 2026 court decisions, an automated message that the call is recorded, a clause in the small print, or an unclear remark during the call did not count as consent.",
+  "penalties": "Section 120: up to 1 year in prison or a fine of up to 720 daily rates (telecom interception: up to 3 months or 180 daily rates). Prosecuted only with the victim's authorization. Civil claims for deletion, and GDPR fines.",
+  "statuteRef": "StGB § 120, ABGB § 16",
+  "openers": [
+    {
+      "lang": "de",
+      "language": "German",
+      "text": "Bevor wir beginnen: Ich zeichne meine Telefonate auf, damit ich genaue Notizen machen kann. Sind Sie damit einverstanden?"
+    }
+  ],
+  "notes": [
+    "Section 120 does not make it a crime to record a call you take part in, so Austria can look one-party. The stricter civil-law rule (OGH RS0031784, applied again in July 2025) is used here.",
+    "A secret recording is justified only in narrow cases, such as when you could not otherwise enforce a claim in court. The judge weighs both sides' interests. Wanting especially strong evidence is not enough (OGH 1 Ob 1/20h)."
+  ],
+  "sources": [
+    {
+      "title": "Strafgesetzbuch § 120: Missbrauch von Tonaufnahme- oder Abhörgeräten (RIS)",
+      "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002296&Paragraf=120",
+      "kind": "statute"
+    },
+    {
+      "title": "OGH Rechtssatz RS0031784: secret recording of business talks and phone calls is unlawful (RIS)",
+      "url": "https://www.ris.bka.gv.at/Dokumente/Justiz/JJR_19921021_OGH0002_009OBA00215_9200000_001/JJR_19921021_OGH0002_009OBA00215_9200000_001.html",
+      "kind": "court"
+    },
+    {
+      "title": "BVwG W252 2289522-1 of 23 April 2026: service hotline recording without active consent (RIS)",
+      "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260423_W252_2289522_1_00",
+      "kind": "court"
+    },
+    {
+      "title": "dataprotect.at: BVwG on secret recording without consent (July 2026)",
+      "url": "https://www.dataprotect.at/2026/07/04/bvwg-heimliche-gespr%C3%A4chsaufzeichnung-ohne-einwilligung-verletzt-geheimhaltungsrecht/",
+      "kind": "secondary"
+    },
+    {
+      "title": "jusguide.at: OGH on secret recordings as evidence (1 Ob 1/20h)",
+      "url": "https://www.jusguide.at/index.php?id=88&tx_ttnews%5Btt_news%5D=24867",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

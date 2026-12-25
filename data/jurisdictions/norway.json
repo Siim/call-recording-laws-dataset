@@ -1,0 +1,40 @@
+{
+  "slug": "norway",
+  "name": "Norway",
+  "kind": "country",
+  "code": "NO",
+  "region": "europe",
+  "phoneConsent": "one-party",
+  "summary": "You may record a call you take part in without breaking criminal law, which only bans recording conversations between others. Data protection rules are strict: outside purely personal use, Datatilsynet expects you to inform people and usually get consent.",
+  "phoneCalls": "Section 205 of the Penal Code (straffeloven) punishes secretly listening to or recording, with a technical device, phone calls or other communication between others, or closed meetings you do not take part in. Datatilsynet puts it simply: to stay clear of the Penal Code, you must be present yourself. A recording that breaks the Penal Code will usually breach data protection law too.",
+  "business": "Tell callers before the call starts that it is recorded, why, and where to read more; \"may be recorded\" is too vague. Documenting an agreement needs consent and a real need. Recording for quality or training must be truly necessary; record in periods and let callers opt out. Securities firms must record investment calls. Employers must inform staff in advance and cannot rely on their consent.",
+  "disclosure": "Announce, before the conversation, that the call is recorded, why, and where to read more on your website. Datatilsynet's own advice: if you are unsure whether you may record, do not do it without telling the person and getting consent.",
+  "penalties": "Secretly recording other people's communication: a fine or up to 2 years in prison. Data protection breaches can bring fines from Datatilsynet.",
+  "statuteRef": "Straffeloven 205",
+  "openers": [
+    {
+      "lang": "nb",
+      "language": "Norwegian (Bokmål)",
+      "text": "Før vi begynner: Jeg tar opp samtalene mine, slik at notatene blir nøyaktige. Er det greit?"
+    }
+  ],
+  "notes": [
+    "Datatilsynet reads the personal-use exemption narrowly. Its example: a homeowner who wants to record a carpenter's visit must first inform and get consent, because the situation resembles being an employer.",
+    "Unsolicited phone sales only bind a consumer after written acceptance, so Datatilsynet says recording such calls to document an agreement is not allowed, even with consent.",
+    "Norwegian courts allow free evidence, so a recording can be used in a dispute, but they are more reluctant when it was made in a way that ignored basic privacy interests."
+  ],
+  "sources": [
+    {
+      "title": "Straffeloven section 205, Lovdata",
+      "url": "https://lovdata.no/lov/2005-05-20-28/§205",
+      "kind": "statute"
+    },
+    {
+      "title": "Datatilsynet: Lydopptak av samtaler",
+      "url": "https://www.datatilsynet.no/personvern-pa-ulike-omrader/overvaking-og-sporing/lydopptak/",
+      "kind": "regulator"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

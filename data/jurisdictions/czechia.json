@@ -1,0 +1,55 @@
+{
+  "slug": "czechia",
+  "name": "Czechia",
+  "kind": "country",
+  "code": "CZ",
+  "region": "eu",
+  "phoneConsent": "all-party",
+  "summary": "Get the other person's consent before recording, unless you need the recording to exercise or protect rights. Czech civil law bans sound recordings of a person's private life without consent, with that exception.",
+  "phoneCalls": "Section 86 of the Civil Code (občanský zákoník) bans intruding on someone's privacy without a legal reason, in particular by making a sound recording of their private life without consent. Section 88 allows recordings made or used to exercise or protect rights. Recording your own call does not breach the secrecy of telephone messages (Constitutional Court, I. ÚS 191/05).",
+  "business": "The GDPR applies: a business needs a legal basis and must tell callers about the recording, its purpose and how long it is kept. Under Section 316 of the Labor Code, an employer may not intercept or record employees' phone calls without a serious reason based on the special nature of its activity, and must then tell employees directly the scope and methods.",
+  "disclosure": "Ask first and record only after the other person agrees. In a business dispute, the Constitutional Court allowed a recording as evidence where the other side was told at the start that the call was monitored. Consent to using a recording can be withdrawn later (Section 87).",
+  "penalties": "Someone recorded unlawfully can sue to stop it, remove its effects and get compensation. GDPR fines apply. Breaching the secrecy of other people's calls: up to 2 years in prison or a ban on activity (Criminal Code 182).",
+  "statuteRef": "Občanský zákoník §§ 86 and 88",
+  "openers": [
+    {
+      "lang": "cs",
+      "language": "Czech",
+      "text": "Než začneme: hovory si nahrávám, aby byly moje poznámky přesné. Souhlasíte s tím?"
+    }
+  ],
+  "notes": [
+    "The Constitutional Court said in 2006 everyone may record their own calls, and courts treat business talk as usually not private. In 2014 it called hidden recording in private and business dealings generally unlawful, so the stricter reading is used.",
+    "The Section 88 exceptions may not be used in a way that is disproportionate to the recorded person's legitimate interests (Section 90).",
+    "If you rely on spoken consent, keep proof. In 2020 the data protection authority (UOOU) found a breach where a company could not show consent given only verbally by phone."
+  ],
+  "sources": [
+    {
+      "title": "e-Sbírka: Zákon č. 89/2012 Sb., občanský zákoník (version in force from 1 January 2026)",
+      "url": "https://e-sbirka.gov.cz/sb/2012/89",
+      "kind": "statute"
+    },
+    {
+      "title": "Ústavní soud, I. ÚS 191/05 of 13 September 2006: recording your own phone calls (NALUS)",
+      "url": "https://nalus.usoud.cz/Search/GetText.aspx?sz=1-191-05",
+      "kind": "court"
+    },
+    {
+      "title": "Ústavní soud, II. ÚS 1774/14 of 9 December 2014: secret recording as evidence",
+      "url": "https://www.usoud.cz/fileadmin/user_upload/Tiskova_mluvci/Publikovane_nalezy/II._US_1774_14_an.pdf",
+      "kind": "court"
+    },
+    {
+      "title": "Ústavní soud, II. ÚS 2299/17: monitored business call as evidence (press release, March 2018)",
+      "url": "https://www.usoud.cz/aktualne/zvukovy-zaznam-tzv-monitorovaneho-hovoru-jako-dukazni-prostredek-v-obcanskem-soudnim-rizeni",
+      "kind": "court"
+    },
+    {
+      "title": "UOOU: Kontrola zpracování osobních údajů při telemarketingu (2020)",
+      "url": "https://uoou.gov.cz/cinnost/ochrana-osobnich-udaju/ukoncene-kontroly/kontroly-za-rok-2020/kontrolni-cinnost-v-oblasti-ochrany-osobnich-udaju-2020/kontrola-zpracovani-osobnich-udaju-pri-telemarketingu",
+      "kind": "regulator"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

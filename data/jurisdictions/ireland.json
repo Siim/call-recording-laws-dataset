@@ -1,0 +1,48 @@
+{
+  "slug": "ireland",
+  "name": "Ireland",
+  "kind": "country",
+  "code": "IE",
+  "region": "eu",
+  "phoneConsent": "one-party",
+  "summary": "You may record a call you take part in without the other person's consent. Irish law treats a recording as interception only when neither the caller nor the person called agreed, but businesses must tell callers under the GDPR.",
+  "phoneCalls": "Section 98 of the Postal and Telecommunications Services Act 1983, as amended in 1993, makes intercepting a call a crime. To intercept means to listen to or record a call in transit, but not where the caller or the intended recipient has consented. A participant gives that consent, so recording your own call is legal.",
+  "business": "A business that records calls processes personal data under the GDPR. Tell callers at the start that the call is recorded and why, and point them to the full privacy notice: who you are, how long recordings are kept and their rights. Record only for a clear purpose and delete recordings when that purpose ends.",
+  "disclosure": "Under the 1993 rule, one party's consent is enough. For data protection, an announcement at the start of the call is the usual notice, and staying on the line after it is commonly treated as agreement. Share the full privacy notice by email or a link.",
+  "penalties": "Intercepting a call without either party's consent is a crime, with up to 5 years in prison on indictment. GDPR breaches, such as recording without proper notice, can bring fines up to €20 million or 4% of worldwide turnover.",
+  "statuteRef": "Postal and Telecommunications Services Act 1983 s. 98",
+  "notes": [
+    "The consent rule comes from section 13 of the 1993 Act, which added the definition of intercept to section 98. The Law Reform Commission's revised text is updated to 2 April 2025.",
+    "The Data Protection Commission's guidance list has no call-recording guide. Its general GDPR principles apply: lawfulness, fairness and transparency, purpose limitation and storage limitation.",
+    "For a participant, recording without telling the caller is not a crime, but for a business it can still breach the GDPR duty to inform (Article 13)."
+  ],
+  "sources": [
+    {
+      "title": "Interception of Postal Packets and Telecommunications Messages (Regulation) Act 1993, revised (section 13)",
+      "url": "https://revisedacts.lawreform.ie/eli/1993/act/10/revised/en/html",
+      "kind": "statute"
+    },
+    {
+      "title": "Data Protection Commission: Guidance on the principles of data protection",
+      "url": "https://www.dataprotection.ie/en/dpc-guidance/guidance-principles-data-protection",
+      "kind": "regulator"
+    },
+    {
+      "title": "GDPR Article 13 (information to be provided)",
+      "url": "https://gdpr-info.eu/art-13-gdpr/",
+      "kind": "secondary"
+    },
+    {
+      "title": "GDPR Article 83 (administrative fines)",
+      "url": "https://gdpr-info.eu/art-83-gdpr/",
+      "kind": "secondary"
+    },
+    {
+      "title": "The Irish Times: Q&A on the legal implications of recording calls (2014)",
+      "url": "https://www.irishtimes.com/news/crime-and-law/q-a-what-are-the-legal-implications-1.1740070",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

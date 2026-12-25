@@ -1,0 +1,47 @@
+{
+  "slug": "district-of-columbia",
+  "name": "District of Columbia",
+  "kind": "us-state",
+  "code": "DC",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "One person on the call can record it, and that can be you. DC law bans recording only when no participant has agreed, or when the aim is a crime or other harm.",
+  "phoneCalls": "D.C. Code 23-542 forbids intercepting a wire or oral communication, but section 23-542(b)(3) allows it when you are a party or one party gave prior consent. The exception does not apply if the recording is made to commit a crime, a civil wrong or any other injurious act. Federal law (18 U.S.C. 2511) is also one-party.",
+  "business": "DC's recording law does not require a beep or announcement when you or your staff take part in the call. To record calls the business is not on, get one participant's agreement first. Do not record to harm someone: that removes the exception. Callers in all-party states such as California should be told at the start.",
+  "disclosure": "Your own consent as a participant is enough; no announcement or beep is required. If you are not on the call, a participant must agree before the recording starts.",
+  "penalties": "Unlawful interception can bring up to 5 years in prison, a fine up to $12,500, or both. Victims can sue for actual damages, at least $100 a day or $1,000 (whichever is higher), plus punitive damages and legal fees.",
+  "statuteRef": "D.C. Code 23-542",
+  "notes": [
+    "Recording to commit a crime, a civil wrong or any other injurious act is not protected, a wider limit than federal law, which dropped the injurious-act wording in 1986.",
+    "If the other person is in an all-party state such as California, that state's law can apply to your call (Kearney v. Salomon Smith Barney, California Supreme Court, 2006)."
+  ],
+  "sources": [
+    {
+      "title": "D.C. Code 23-542, Interception, disclosure, and use of wire or oral communications prohibited",
+      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/23-542",
+      "kind": "statute"
+    },
+    {
+      "title": "D.C. Code 23-554, Civil action",
+      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/23-554",
+      "kind": "statute"
+    },
+    {
+      "title": "D.C. Code 22-3571.01, Fines for criminal offenses",
+      "url": "https://code.dccouncil.gov/us/dc/council/code/sections/22-3571.01",
+      "kind": "statute"
+    },
+    {
+      "title": "18 U.S.C. 2511, federal Wiretap Act (US Code on govinfo.gov)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partI-chap119-sec2511.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "Wikipedia: Telephone call recording laws",
+      "url": "https://en.wikipedia.org/wiki/Telephone_call_recording_laws",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

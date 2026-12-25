@@ -1,0 +1,50 @@
+{
+  "slug": "connecticut",
+  "name": "Connecticut",
+  "kind": "us-state",
+  "code": "CT",
+  "region": "us",
+  "phoneConsent": "all-party",
+  "inPersonConsent": "one-party",
+  "summary": "Everyone on a phone call must be told or agree before you record it. Connecticut lets anyone recorded without that notice or consent sue, even though its criminal law only requires one party's consent.",
+  "phoneCalls": "Connecticut General Statutes 52-570d bans recording a private phone call unless all parties consent in writing or on the recording, the recorder gives a spoken notice recorded at the start, or an automatic tone sounds about every 15 seconds. A participant has no exception. The criminal eavesdropping law (53a-189) only reaches outsiders recording without one party's consent.",
+  "inPerson": "Face-to-face conversations follow the criminal eavesdropping law only: someone not present needs the consent of at least one participant. A participant may record an in-person talk without telling the others.",
+  "business": "Use a recorded notice at the start of each call or a 15-second tone, or get written consent. Businesses that handle data of 35,000 or more consumers, or any sensitive data, must follow the Connecticut Data Privacy Act: a privacy notice, data limited to what is necessary, and access and deletion rights.",
+  "disclosure": "Three methods count: consent of all parties given in writing or recorded at the start; a spoken notice by the person recording, captured at the start of the recording; or an automatic tone repeated about every 15 seconds.",
+  "penalties": "Recording a call without consent or notice exposes you to a civil suit for damages, costs and attorney's fees. Eavesdropping as an outsider is a class D felony: up to 5 years in prison and a fine up to $5,000.",
+  "statuteRef": "Conn. Gen. Stat. 52-570d and 53a-189",
+  "notes": [
+    "Sources split: some list Connecticut as one-party because its criminal law is. The civil statute 52-570d still requires all-party consent or notice for phone calls, so the stricter rule is shown.",
+    "Courts have not settled whether 52-570d covers calls with people in other states, so treat any call with a Connecticut party as covered.",
+    "Exceptions include recording calls that carry threats of extortion or bodily harm, and calls received repeatedly or at an extremely inconvenient hour."
+  ],
+  "sources": [
+    {
+      "title": "Connecticut Attorney General: The Connecticut Data Privacy Act",
+      "url": "https://portal.ct.gov/ag/sections/privacy/the-connecticut-data-privacy-act",
+      "kind": "regulator"
+    },
+    {
+      "title": "Connecticut General Statutes 52-570d, Action for illegal recording of private telephonic communications (FindLaw)",
+      "url": "https://codes.findlaw.com/ct/title-52-civil-actions/ct-gen-st-sect-52-570d/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Connecticut General Statutes 53a-189, Eavesdropping (FindLaw)",
+      "url": "https://codes.findlaw.com/ct/title-53a-penal-code/ct-gen-st-sect-53a-189/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Connecticut recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/connecticut/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Wikipedia: Telephone call recording laws",
+      "url": "https://en.wikipedia.org/wiki/Telephone_call_recording_laws",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

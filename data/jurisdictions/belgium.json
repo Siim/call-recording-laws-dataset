@@ -1,0 +1,60 @@
+{
+  "slug": "belgium",
+  "name": "Belgium",
+  "kind": "country",
+  "code": "BE",
+  "region": "eu",
+  "phoneConsent": "one-party",
+  "summary": "You may record a call you take part in without asking. Belgian criminal law only bans intercepting communication you are not part of, but a business that records calls must inform everyone on the call first.",
+  "phoneCalls": "Since 1 September 2026, Article 342 of the new Criminal Code (formerly Article 314bis) punishes intercepting, learning the content of or recording non-public communication you do not take part in, without everyone's consent. Recording your own call falls outside it. Article 344 punishes using even a lawfully made recording with intent to defraud or harm. Face-to-face talks follow the same rule.",
+  "business": "A business that records calls must follow the GDPR and Article 10/1 of the Data Protection Act of 30 July 2018 (formerly Article 128 of the Electronic Communications Act). Recording as proof of a transaction is allowed if everyone is told beforehand about the recording, its exact purpose and how long it is kept. Delete it once the transaction can no longer be challenged in court.",
+  "disclosure": "Tell everyone on the call before recording starts: that you record, the exact purpose and how long you keep it. The data protection authority (APD/GBA) says informing only your own staff is not enough: clients and other third parties must be told too.",
+  "penalties": "Articles 342 and 344: level 2, which means 6 months to 3 years in prison or an alternative such as probation or community service. Companies face fines above EUR 20,000, up to EUR 360,000. GDPR fines are separate.",
+  "statuteRef": "Criminal Code 342 and 344; Act of 30 July 2018, art. 10/1",
+  "openers": [
+    {
+      "lang": "nl",
+      "language": "Dutch",
+      "text": "Voor we beginnen: ik neem mijn gesprekken op om nauwkeurige notities te kunnen maken. Gaat u daarmee akkoord?"
+    },
+    {
+      "lang": "fr",
+      "language": "French",
+      "text": "Avant de commencer : j'enregistre mes appels afin de pouvoir prendre des notes précises. Êtes-vous d'accord ?"
+    }
+  ],
+  "notes": [
+    "The new Criminal Code was due on 8 April 2026 but took effect on 1 September 2026. Acts committed earlier fall under old Article 314bis, unless the new law is milder.",
+    "Call centers may listen to and record calls only to check service quality. Staff must be told in advance, and recordings may be kept for one month at most (Article 10/1, paragraph 2).",
+    "Decision 102/2026 (May 2026, under appeal): the data protection authority fined a water company EUR 85,000 for incomplete, scattered information about recorded calls. Staying on the line after hearing a call may be recorded was not consent."
+  ],
+  "sources": [
+    {
+      "title": "Justel: Act of 29 February 2024 introducing Book II of the Criminal Code (Articles 342 to 347)",
+      "url": "https://www.ejustice.just.fgov.be/eli/wet/2024/02/29/2024002088/justel",
+      "kind": "statute"
+    },
+    {
+      "title": "Justel: Act of 29 February 2024 introducing Book I of the Criminal Code (penalty levels, Articles 36 and 38)",
+      "url": "https://www.ejustice.just.fgov.be/eli/wet/2024/02/29/2024002052/justel",
+      "kind": "statute"
+    },
+    {
+      "title": "Justel: Act of 30 July 2018 on data protection, Article 10/1 (in force 10 January 2022)",
+      "url": "https://www.ejustice.just.fgov.be/eli/wet/2018/07/30/2018040581/justel",
+      "kind": "statute"
+    },
+    {
+      "title": "APD: Conversations téléphoniques professionnelles",
+      "url": "https://www.autoriteprotectiondonnees.be/professionnel/themes/vie-privee-sur-le-lieu-de-travail/surveillance-de-l-employeur/conversations-telephoniques-professionnelles",
+      "kind": "regulator"
+    },
+    {
+      "title": "APD Litigation Chamber, decision 102/2026 of 12 May 2026 (call recording)",
+      "url": "https://www.gegevensbeschermingsautoriteit.be/publications/beslissing-ten-gronde-nr.-102-2026.pdf",
+      "kind": "regulator"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

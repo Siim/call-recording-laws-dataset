@@ -1,0 +1,48 @@
+{
+  "slug": "colorado",
+  "name": "Colorado",
+  "kind": "us-state",
+  "code": "CO",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "One person on the call can record it, and that can be you. Colorado's wiretapping and eavesdropping laws only cover people who are not part of the conversation.",
+  "phoneCalls": "Colorado's wiretapping law (Colorado Revised Statutes 18-9-303) applies only to someone who is not a sender or intended receiver of a phone or electronic communication, and only when neither the sender nor a receiver consented. A participant may record a call without telling anyone. In-person talks follow the same one-party rule under the eavesdropping law (18-9-304).",
+  "business": "Colorado's recording laws do not require a beep or announcement when you or your staff take part in the call. Recording on your own premises for security or business purposes is allowed with reasonable public notice. Larger data handlers (100,000 Colorado consumers a year, or 25,000 plus data sales) must follow the Colorado Privacy Act.",
+  "disclosure": "Your own consent as a participant is enough, and no announcement is required. The business-premises exception needs reasonable notice to the public. Tell callers in all-party states such as California at the start of the call.",
+  "penalties": "Wiretapping and eavesdropping are class 2 misdemeanors: up to 120 days in jail, a fine up to $750, or both. State law gives no general civil claim, but federal law does.",
+  "statuteRef": "Colo. Rev. Stat. 18-9-303 and 18-9-304",
+  "notes": [
+    "Older guides list wiretapping as a felony. It became a class 2 misdemeanor on 1 October 2023 under House Bill 23-1293. Eavesdropping became one on 1 March 2022 under Senate Bill 21-271.",
+    "The Colorado Privacy Act has applied since 1 July 2023. Only the Attorney General and district attorneys enforce it; consumers cannot sue under it.",
+    "If the other person is in an all-party state such as California, that state's law can apply to your call (Kearney v. Salomon Smith Barney, California Supreme Court, 2006)."
+  ],
+  "sources": [
+    {
+      "title": "Colorado General Assembly: SB21-190, Protect Personal Data Privacy (Colorado Privacy Act)",
+      "url": "https://leg.colorado.gov/bills/sb21-190",
+      "kind": "statute"
+    },
+    {
+      "title": "Colorado General Assembly: SB21-271, Misdemeanor Reform",
+      "url": "https://leg.colorado.gov/bills/sb21-271",
+      "kind": "statute"
+    },
+    {
+      "title": "Colorado General Assembly: HB23-1293, Felony Sentencing Commission Recommendations",
+      "url": "https://leg.colorado.gov/bills/hb23-1293",
+      "kind": "statute"
+    },
+    {
+      "title": "Colorado Revised Statutes 18-9-303, Wiretapping (Colorado Public Law)",
+      "url": "https://colorado.public.law/statutes/crs_18-9-303",
+      "kind": "secondary"
+    },
+    {
+      "title": "Colorado Revised Statutes 18-9-305, Exceptions (FindLaw)",
+      "url": "https://codes.findlaw.com/co/title-18-criminal-code/co-rev-st-sect-18-9-305/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

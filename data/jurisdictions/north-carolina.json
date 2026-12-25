@@ -1,0 +1,46 @@
+{
+  "slug": "north-carolina",
+  "name": "North Carolina",
+  "kind": "us-state",
+  "code": "NC",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "One-party consent: you may record a call you take part in without telling the others. North Carolina's electronic surveillance law makes interception a felony only when no party has consented.",
+  "phoneCalls": "North Carolina's electronic surveillance law (N.C. Gen. Stat. 15A-287) makes it a Class H felony to intercept a wire, oral or electronic communication without the consent of at least one party to it. A participant's own consent is enough, and federal law (18 U.S.C. 2511(2)(d)) agrees. A 2023 bill (Senate Bill 367) to require all-party consent stalled in committee.",
+  "business": "North Carolina law requires no announcement, but announce at the start when the other person may be in an all-party state. North Carolina has no general consumer privacy law as of 2026; the 2025 bills (House Bill 462 and Senate Bill 757) had not passed by mid-2026.",
+  "disclosure": "Your own consent as a participant is enough. Consent can also be implied when a person is told the call is monitored and keeps talking (State v. Price, 2005). In-person talk is covered only where the speaker reasonably expects privacy.",
+  "penalties": "A Class H felony. A person recorded unlawfully can sue for actual damages or $100 per day (at least $1,000), plus punitive damages and legal fees (G.S. 15A-296).",
+  "statuteRef": "N.C. Gen. Stat. 15A-287",
+  "notes": [
+    "Calling someone in an all-party state such as California? Their law may apply. California's Supreme Court applied its all-party rule to calls a broker recorded in Georgia (Kearney v. Salomon Smith Barney, 2006)."
+  ],
+  "sources": [
+    {
+      "title": "N.C. Gen. Stat. 15A-287, North Carolina General Assembly",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_15a/GS_15a-287.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "UNC School of Government: Senate Bill 367 (2023), Intercept Communications/All Parties Consent",
+      "url": "https://lrs.sog.unc.edu/bill/intercept-communicationsall-parties-consent",
+      "kind": "secondary"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: North Carolina recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/north-carolina/",
+      "kind": "secondary"
+    },
+    {
+      "title": "RecordingLaw.com: North Carolina data privacy laws",
+      "url": "https://www.recordinglaw.com/us-laws/data-privacy-laws/north-carolina-data-privacy-laws/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Kearney v. Salomon Smith Barney, California Supreme Court (2006)",
+      "url": "https://caselaw.findlaw.com/court/ca-supreme-court/1099204.html",
+      "kind": "court"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

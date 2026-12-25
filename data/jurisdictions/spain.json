@@ -1,0 +1,50 @@
+{
+  "slug": "spain",
+  "name": "Spain",
+  "kind": "country",
+  "code": "ES",
+  "region": "eu",
+  "phoneConsent": "one-party",
+  "summary": "You may record a call you take part in without the other person's consent. Spain's Constitutional Court ruled in 1984 that recording your own conversation does not breach the secrecy of communications, but a business must give GDPR notice.",
+  "phoneCalls": "In judgment 114/1984 the Constitutional Court held that the secrecy of communications (Constitution article 18.3) protects a call against outsiders, not against the people taking part. Intercepting or recording other people's calls to pry into their secrets is a crime under Criminal Code article 197. Recording your own call is not, but revealing intimate details from it can breach the right to privacy.",
+  "business": "A business that records calls must follow the GDPR. The AEPD expects the basic information as a clear, short spoken message at the start, understood by the caller before any data is collected, with the full notice offered by another channel. Record for a stated purpose and keep recordings only as long as needed.",
+  "disclosure": "A short spoken notice at the start: who is recording, why, and where to find more information. Make sure the caller has understood it before you continue. The full notice can follow by email or on a website.",
+  "penalties": "Intercepting or recording other people's communications to discover their secrets: 1-4 years in prison and a fine. Spreading what was obtained: 2-5 years (Criminal Code 197). GDPR breaches: fines up to €20 million or 4% of turnover.",
+  "statuteRef": "STC 114/1984; Código Penal art. 197",
+  "openers": [
+    {
+      "lang": "es",
+      "language": "Spanish",
+      "text": "Antes de empezar: grabo mis llamadas para poder tomar notas precisas. ¿Le parece bien?"
+    }
+  ],
+  "notes": [
+    "The 1984 ruling says a participant may still owe discretion: revealing intimate details from the call can infringe the right to privacy (Constitution article 18.1) and the civil privacy law, Ley Orgánica 1/1982.",
+    "The Criminal Code text checked is the consolidated version last modified on 9 April 2026.",
+    "The AEPD guide on the duty to inform is marked as under revision."
+  ],
+  "sources": [
+    {
+      "title": "Tribunal Constitucional, STC 114/1984 (29 November 1984)",
+      "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/367",
+      "kind": "court"
+    },
+    {
+      "title": "Código Penal, consolidated text (BOE), article 197",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-25444",
+      "kind": "statute"
+    },
+    {
+      "title": "AEPD: Guía para el cumplimiento del deber de informar",
+      "url": "https://www.aepd.es/guias/guia-modelo-clausula-informativa.pdf",
+      "kind": "regulator"
+    },
+    {
+      "title": "GDPR Article 83 (administrative fines)",
+      "url": "https://gdpr-info.eu/art-83-gdpr/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

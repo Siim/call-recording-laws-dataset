@@ -1,0 +1,54 @@
+{
+  "slug": "poland",
+  "name": "Poland",
+  "kind": "country",
+  "code": "PL",
+  "region": "eu",
+  "phoneConsent": "all-party",
+  "summary": "Get the other person's consent before you record. Recording your own call is not a crime in Poland, but the Supreme Court treats a secret recording as a breach of personal rights under civil law, and a business must also follow the GDPR.",
+  "phoneCalls": "Article 267 of the Criminal Code (Kodeks karny) punishes getting information not meant for you, for example by connecting to a telecom network or using a listening device, and passing it on. Your own call is meant for you, so recording it is not a crime. Civil courts go further: secretly recording a conversation, even a business one, can breach personal rights (Civil Code Articles 23 and 24).",
+  "business": "The GDPR (RODO) applies when a business records calls: it needs a legal basis and must tell callers who records, why and for how long, when recording starts. The data protection authority (UODO) says an employer may not invade staff privacy, for example by monitoring their phone calls, without a serious reason linked to the nature of the work.",
+  "disclosure": "Ask at the start and record only after the other person agrees. In business talks, a court held that you must tell the other side you want to record. A business must also give the GDPR information (who records, why, how long) or say where to find it.",
+  "penalties": "Article 267: a fine, restriction of liberty or up to 2 years in prison, prosecuted only at the victim's request. Civil courts can order a secret recording destroyed. GDPR fines from the UODO are separate.",
+  "statuteRef": "Kodeks karny art. 267; Kodeks cywilny art. 23 and 24",
+  "openers": [
+    {
+      "lang": "pl",
+      "language": "Polish",
+      "text": "Zanim zaczniemy: nagrywam swoje rozmowy, żeby móc robić dokładne notatki. Czy wyraża Pan/Pani na to zgodę?"
+    }
+  ],
+  "notes": [
+    "Criminal law alone would make Poland one-party. The Supreme Court (I CSK 292/17, 2018) held that secretly recording someone breaches their personal rights, and a court applied this to business talks in 2024, so the stricter reading is used here.",
+    "The 2025 and 2026 amendments to the Criminal Code (up to Dz.U. 2026 poz. 988) did not reword Article 267. A July 2026 change only widened a cross-reference to it in Article 269b."
+  ],
+  "sources": [
+    {
+      "title": "Kodeks karny, consolidated text, Dz.U. 2025 poz. 383 (Sejm ELI)",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2025/383/text.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "Sejm ELI: Kodeks karny (Dz.U. 1997 nr 88 poz. 553), status and amending acts",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/1997/553",
+      "kind": "statute"
+    },
+    {
+      "title": "Act of 15 May 2026 amending the Criminal Code (Dz.U. 2026 poz. 902)",
+      "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/902/text.pdf",
+      "kind": "statute"
+    },
+    {
+      "title": "Sąd Apelacyjny w Krakowie, I ACa 609/23 of 21 June 2024: secret recording of business talks, applying SN I CSK 292/17 (SAOS)",
+      "url": "https://www.saos.org.pl/judgments/528453",
+      "kind": "court"
+    },
+    {
+      "title": "UODO: Ochrona danych osobowych w miejscu pracy. Poradnik dla pracodawców (2018)",
+      "url": "https://uodo.gov.pl/pl/file/1469",
+      "kind": "regulator"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

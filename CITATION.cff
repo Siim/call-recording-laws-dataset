@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite it as below.
+title: Call recording laws dataset
+type: dataset
+version: 1.0.0
+date-released: 2026-12-25
+license: CC-BY-4.0
+url: https://superscribe.io/tools/call-recording-laws
+repository-code: https://github.com/Siim/call-recording-laws-dataset
+abstract: Call recording consent rules for all 50 US states, Washington DC and 33 countries, with statute references, 402 source links, confidence ratings and review dates.
+authors:
+  - name: Superscribe OÜ
+    website: https://superscribe.io
+keywords: [call recording, consent, wiretapping, privacy, GDPR, legal data]

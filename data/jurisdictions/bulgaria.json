@@ -1,0 +1,50 @@
+{
+  "slug": "bulgaria",
+  "name": "Bulgaria",
+  "kind": "country",
+  "code": "BG",
+  "region": "eu",
+  "phoneConsent": "all-party",
+  "summary": "Tell everyone on the call before you record it. Bulgaria's Constitution bans recording a person without their knowledge or against their express objection, unless a law allows it.",
+  "phoneCalls": "Article 32(2) of the Constitution says no one may be recorded without their knowledge or despite their express objection, except where a law allows it. The Criminal Code (Article 171(3)) punishes using special technical means to access or learn a message sent by phone or other telecoms that was not addressed to you, which targets outsiders rather than participants.",
+  "business": "GDPR applies. Tell callers at the start of the call that it is recorded and why, have a legal basis, and keep recordings only as long as that purpose needs. If a caller expressly objects, do not record, because the Constitution protects that objection.",
+  "disclosure": "Make sure every participant knows before recording starts, for example with a spoken announcement at the start of the call. If anyone expressly objects, do not record. The constitutional test is knowledge and no express objection.",
+  "penalties": "Intercepting a phone message not addressed to you with special technical means: up to 2 years in prison, or up to 3 years plus a fine if done for gain or causing significant harm. GDPR fines apply to businesses.",
+  "statuteRef": "Constitution Art. 32(2); Nakazatelen kodeks Art. 171(3)",
+  "openers": [
+    {
+      "lang": "bg",
+      "language": "Bulgarian",
+      "text": "Преди да започнем: записвам разговорите си, за да имам точни бележки. Съгласни ли сте?"
+    }
+  ],
+  "notes": [
+    "The criminal offence covers messages not addressed to you, so a participant who records is not committing it. The constitutional rule still requires the other person's knowledge.",
+    "Article 32 of the Constitution has not changed since 1991. The 2023 constitutional amendments did not touch it.",
+    "Courts apply Article 32(2) to participants. In 2023 a district court made someone pay damages for secretly recording two of their own calls with the claimant. The Supreme Court of Cassation excludes such recordings from criminal cases."
+  ],
+  "sources": [
+    {
+      "title": "Constitution of the Republic of Bulgaria (Presidency of Bulgaria)",
+      "url": "https://www.president.bg/cat115/Konstitucia-na-Republika-Balgaria/",
+      "kind": "statute"
+    },
+    {
+      "title": "Nakazatelen kodeks (Criminal Code), consolidated text, Article 171 (Lex.bg)",
+      "url": "https://lex.bg/laws/ldoc/1589654529",
+      "kind": "statute"
+    },
+    {
+      "title": "Ihtiman District Court, decision No. 5 of 9 January 2023, civil case 286/2022 (damages for secretly recorded phone calls)",
+      "url": "https://dela.bg/Acts/2c37082c-2bc7-46b9-94bc-ca03b991139d",
+      "kind": "court"
+    },
+    {
+      "title": "Lex.bg News: recordings as evidence in criminal proceedings, on Supreme Court of Cassation decision No. 456/2012",
+      "url": "https://news.lex.bg/guestpost/%D0%B7%D0%B0-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8%D1%82%D0%B5-%D0%BA%D0%B0%D1%82%D0%BE-%D0%B4%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D0%B5%D0%BB%D1%81%D1%82%D0%B2%D0%BE-%D0%B2-%D0%BD%D0%B0%D0%BA%D0%B0/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

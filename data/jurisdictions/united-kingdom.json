@@ -1,0 +1,47 @@
+{
+  "slug": "united-kingdom",
+  "name": "United Kingdom",
+  "kind": "country",
+  "code": "GB",
+  "region": "europe",
+  "phoneConsent": "one-party",
+  "summary": "You may record a call you take part in without the other person's consent. Only intercepting a call you are not part of is a crime, but a business that records calls must tell callers.",
+  "phoneCalls": "The Investigatory Powers Act 2016 makes unlawful interception a crime (section 3). Interception means making a call's content available to someone who is not the sender or intended recipient (section 4), so a participant who records their own call does not intercept it. A business recording on its own phone system relies on the Interception by Businesses Regulations 2018 for lawful authority.",
+  "business": "Under UK GDPR, the ICO says callers must be told the call is recorded and why. A recorded message is good practice, or staff must say it; other details can follow by email or link. A company system may record only for listed purposes, such as proving facts or checking standards, and its users must be told. FCA rules make investment firms record order-related calls.",
+  "disclosure": "A short announcement at the start, recorded or spoken by staff, saying the call is recorded and why. The rest of the privacy information can follow by email or a link. A private person recording a call for their own use does not have to tell anyone.",
+  "penalties": "Unlawful interception: up to 2 years in prison, a fine, or both. UK GDPR breaches: fines up to £17.5 million or 4% of worldwide annual turnover, whichever is higher.",
+  "statuteRef": "Investigatory Powers Act 2016 ss. 3-4",
+  "notes": [
+    "Making a recording and sharing it are separate questions. Once a recording is used beyond personal purposes, UK GDPR and privacy law can apply even if making it was lawful.",
+    "Investment firms under FCA rule SYSC 10A must record relevant calls, tell clients in advance, and keep recordings for 5 years, or up to 7 if the FCA asks."
+  ],
+  "sources": [
+    {
+      "title": "Investigatory Powers Act 2016, section 4 (definition of interception)",
+      "url": "https://www.legislation.gov.uk/ukpga/2016/25/section/4",
+      "kind": "statute"
+    },
+    {
+      "title": "Investigatory Powers Act 2016, section 3 (offence of unlawful interception)",
+      "url": "https://www.legislation.gov.uk/ukpga/2016/25/section/3",
+      "kind": "statute"
+    },
+    {
+      "title": "Investigatory Powers (Interception by Businesses etc. for Monitoring and Record-keeping Purposes) Regulations 2018",
+      "url": "https://www.legislation.gov.uk/uksi/2018/356/contents",
+      "kind": "statute"
+    },
+    {
+      "title": "ICO: Monitoring workers, can we monitor telephone calls?",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/specific-data-protection-considerations-for-different-ways-or-methods-of-monitoring-workers/",
+      "kind": "regulator"
+    },
+    {
+      "title": "FCA Handbook SYSC 10A: recording telephone conversations and electronic communications",
+      "url": "https://www.handbook.fca.org.uk/handbook/SYSC/10A/1.html",
+      "kind": "regulator"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

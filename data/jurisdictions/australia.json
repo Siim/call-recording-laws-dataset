@@ -1,0 +1,48 @@
+{
+  "slug": "australia",
+  "name": "Australia",
+  "kind": "country",
+  "code": "AU",
+  "region": "oceania",
+  "phoneConsent": "all-party",
+  "summary": "Get everyone's consent before you record: that is the safe rule anywhere in Australia. NSW, Western Australia, South Australia, Tasmania and the ACT require all parties to agree, with some exceptions, while Victoria, Queensland and the Northern Territory let a participant record.",
+  "phoneCalls": "Two layers apply. The Commonwealth Telecommunications (Interception and Access) Act 1979 bans intercepting a call in transit without the knowledge of the person speaking; a participant recording on their own device is generally not treated as intercepting. State and territory surveillance or listening devices Acts then decide. In the all-party states, a participant may record without everyone's consent only under exceptions, such as protecting their lawful interests.",
+  "business": "Assume all-party consent unless everyone on the call is in Victoria, Queensland or the Northern Territory, and announce the recording and its purpose at the start. Businesses under the Privacy Act 1988, mostly those with turnover above A$3 million, must also give APP 5 notice, ideally at the start, use recordings only for that purpose, keep them secure and destroy them when no longer needed.",
+  "disclosure": "Consent can be express or implied. An announcement at the start of the call, after which the other person stays on without objecting, generally counts as implied consent. Terms on a website or in a contract only help if the other person has actually seen them.",
+  "penalties": "State penalties differ. NSW: up to 5 years in prison. Western Australia: up to A$5,000, 12 months in prison, or both for a person, A$50,000 for a company. South Australia: up to A$75,000 for a company.",
+  "statuteRef": "TIA Act 1979 (Cth); state surveillance and listening devices Acts",
+  "notes": [
+    "One-party: Victoria (Surveillance Devices Act 1999 s. 6), Queensland (Invasion of Privacy Act 1971 s. 43) and the Northern Territory (Surveillance Devices Act 2007 s. 11) let a participant record without consent.",
+    "All-party, with exceptions: NSW, Western Australia, South Australia, Tasmania and the ACT. A participant may still record to protect their lawful interests, and in NSW, Tasmania and the ACT if the recording is not meant for anyone outside the call.",
+    "Every state and territory also restricts passing a recording on. Since 10 June 2025, people can sue for a serious invasion of privacy under a statutory tort in the Privacy Act 1988."
+  ],
+  "sources": [
+    {
+      "title": "Telecommunications (Interception and Access) Act 1979 (Cth)",
+      "url": "https://www.legislation.gov.au/C2004A02124/latest/text",
+      "kind": "statute"
+    },
+    {
+      "title": "Surveillance Devices Act 1998 (WA), section 5, version as at 5 April 2023",
+      "url": "https://legislation.wa.gov.au/legislation/prod/filestore.nsf/FileURL/mrdoc_45890.pdf/$FILE/Surveillance%20Devices%20Act%201998%20-%20[02-g0-00].pdf?OpenElement=",
+      "kind": "statute"
+    },
+    {
+      "title": "Listening Devices Act 1991 (Tas), section 5",
+      "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-1991-021",
+      "kind": "statute"
+    },
+    {
+      "title": "OAIC: APP Guidelines, Chapter 5 (notification of the collection of personal information)",
+      "url": "https://www.oaic.gov.au/privacy/australian-privacy-principles-guidelines/chapter-5-app-5-notification-of-the-collection-of-personal-information",
+      "kind": "regulator"
+    },
+    {
+      "title": "DW Fox Tucker: When is consent required to record a conversation? (August 2026)",
+      "url": "https://www.dwfoxtucker.com.au/2026/08/when-is-consent-required-to-record-a-conversation",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "medium",
+  "lastChecked": "2026-10-14"
+}

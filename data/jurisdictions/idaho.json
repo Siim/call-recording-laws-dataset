@@ -1,0 +1,46 @@
+{
+  "slug": "idaho",
+  "name": "Idaho",
+  "kind": "us-state",
+  "code": "ID",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "One person on the call can record it, and that can be you. Idaho makes interception a felony only when no participant has given prior consent.",
+  "phoneCalls": "Idaho Code 18-6702 makes it a felony to intercept a wire, electronic or oral communication. Paragraph (2)(d) allows interception when one of the parties has given prior consent, and a participant's own consent counts. Intercepting any communication to commit a crime stays unlawful. Federal law (18 U.S.C. 2511) is also one-party.",
+  "business": "Idaho's recording law does not require a beep or announcement when you or your staff take part in the call. To record calls the business is not on, get one participant's agreement first. Tell callers in all-party states such as California at the start.",
+  "disclosure": "Your own consent as a participant is enough, and no announcement is required. If you are not on the call, consent must come before the recording. In-person talks where the speaker has no reasonable expectation of privacy are not protected.",
+  "penalties": "Unlawful interception is a felony: up to 5 years in prison, a fine up to $5,000, or both. Victims can sue for actual damages, at least $100 a day or $1,000, plus punitive damages and legal fees.",
+  "statuteRef": "Idaho Code 18-6702",
+  "notes": [
+    "If the other person is in an all-party state such as California, that state's law can apply to your call (Kearney v. Salomon Smith Barney, California Supreme Court, 2006)."
+  ],
+  "sources": [
+    {
+      "title": "Idaho Legislature: Idaho Code 18-6702, Interception and disclosure of wire, electronic or oral communications prohibited",
+      "url": "https://legislature.idaho.gov/statutesrules/idstat/title18/t18ch67/sect18-6702/",
+      "kind": "statute"
+    },
+    {
+      "title": "Idaho Code 18-6702, Interception and disclosure of wire, electronic or oral communications (FindLaw)",
+      "url": "https://codes.findlaw.com/id/title-18-crimes-and-punishments/id-st-sect-18-6702/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Idaho Code 18-6709, Recovery of civil damages (FindLaw)",
+      "url": "https://codes.findlaw.com/id/title-18-crimes-and-punishments/id-st-sect-18-6709/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Idaho recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/idaho/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Wikipedia: Telephone call recording laws",
+      "url": "https://en.wikipedia.org/wiki/Telephone_call_recording_laws",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

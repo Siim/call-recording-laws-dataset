@@ -1,0 +1,48 @@
+{
+  "slug": "wisconsin",
+  "name": "Wisconsin",
+  "kind": "us-state",
+  "code": "WI",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "You can record a call you take part in without asking the others. Wisconsin civil courts, though, generally reject a call recording unless the person was told at the time about the recording and its possible use in court.",
+  "phoneCalls": "Wisconsin Statutes section 968.31 makes intercepting a call or other electronic communication a Class H felony. Subsection (2)(c) allows it when you are a party to the communication or one party gave prior consent, unless the purpose is a crime, a civil wrong or another harmful act. Section 885.365 separately limits phone recordings as evidence in civil cases.",
+  "business": "Wisconsin sets no notice rule for a participant who records, and it has no general consumer privacy law. To keep a recording usable in a civil dispute, tell the other person at the start that the call is recorded and may be used in court. Lawyers should not record clients without informed consent (State Bar ethics opinion EF-24-01, 2024).",
+  "disclosure": "As a participant, your own consent is enough under the criminal law. For use in a civil case, the person must be told at the time that the call is recorded and may be used in court, or a carrier-supplied recorder tone must sound about every 15 seconds.",
+  "penalties": "Class H felony: up to 6 years in prison, a fine up to $10,000, or both. Victims can sue for actual damages of at least $100 a day or $1,000, whichever is higher, plus punitive damages and legal fees.",
+  "statuteRef": "Wis. Stat. 968.31",
+  "notes": [
+    "In-person conversations follow the same rule where the speaker expects privacy. Courts look at the whole situation, such as volume, who could overhear and the setting (State v. Duchow, 2008).",
+    "The evidence rule in section 885.365 does not make a recording illegal. It only limits its use in civil court.",
+    "If the other person may be in an all-party state such as California or Washington, get their consent as well."
+  ],
+  "sources": [
+    {
+      "title": "Wisconsin Statutes 968.31 (Wisconsin State Legislature)",
+      "url": "https://docs.legis.wisconsin.gov/statutes/statutes/968/31",
+      "kind": "statute"
+    },
+    {
+      "title": "Wisconsin Statutes 885.365, recorded telephone conversation (Wisconsin State Legislature)",
+      "url": "https://docs.legis.wisconsin.gov/document/statutes/885.365",
+      "kind": "statute"
+    },
+    {
+      "title": "Wis. Stat. 885.365, FindLaw copy current to January 2025",
+      "url": "https://codes.findlaw.com/wi/testimony-documentary-evidence-and-presumptions-ch-885-to-891/wi-st-885-365/",
+      "kind": "secondary"
+    },
+    {
+      "title": "Wisconsin ethics opinion EF-24-01: recording others without disclosure or consent (Wisconsin Lawyer, 2024)",
+      "url": "https://www.wisbar.org/NewsPublications/WisconsinLawyer/Pages/Article.aspx?Volume=97&Issue=3&ArticleID=30295",
+      "kind": "secondary"
+    },
+    {
+      "title": "Reporters Committee for Freedom of the Press: Wisconsin recording guide",
+      "url": "https://www.rcfp.org/reporters-recording-guide/wisconsin/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

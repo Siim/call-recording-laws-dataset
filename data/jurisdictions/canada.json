@@ -1,0 +1,60 @@
+{
+  "slug": "canada",
+  "name": "Canada",
+  "kind": "country",
+  "code": "CA",
+  "region": "americas",
+  "phoneConsent": "one-party",
+  "summary": "You may record a call you take part in without the other person's consent. The Criminal Code allows interception when one party consents, but a business must tell callers and explain why under privacy law.",
+  "phoneCalls": "Section 184 of the Criminal Code makes it a crime to intercept a private communication, but not for someone who has the express or implied consent of the person who made it or the person it was meant for. A participant can give that consent, so recording your own call is legal. Disclosing a recording made without any party's consent is a separate crime (section 193).",
+  "business": "Businesses covered by PIPEDA must tell the caller at the start that the call is recorded, state the purpose clearly and narrowly, and get consent. If recording is not essential, offer an alternative, such as an unrecorded call. Use recordings only for the stated purpose and keep them only as long as needed. Quebec, Alberta and British Columbia have their own similar laws.",
+  "disclosure": "A clear notice before the conversation, such as 'this call is recorded so I can keep accurate notes', gives implied consent if the person carries on. It applies to calls you make as well as calls you receive. Voiceprints or other sensitive uses may need express consent.",
+  "penalties": "Intercepting a private communication without any party's consent: up to 5 years in prison. Using or disclosing it: up to 2 years. Under PIPEDA, the Federal Court can order a business to fix its practices and pay damages.",
+  "statuteRef": "Criminal Code s. 184; PIPEDA",
+  "openers": [
+    {
+      "lang": "en",
+      "language": "English",
+      "text": "Before we start: I record my calls so I can keep accurate notes. Is that OK with you?"
+    },
+    {
+      "lang": "fr",
+      "language": "French",
+      "text": "Avant de commencer : j'enregistre mes appels afin de prendre des notes précises. Est-ce que cela vous convient?"
+    }
+  ],
+  "notes": [
+    "On 8 October 2026 the Privacy Commissioner rewrote its call-recording guidance, which dated from 2018. It now asks for narrowly stated purposes, an alternative to recording when recording is not essential, and possibly express consent for voiceprints.",
+    "Bill C-36, introduced on 15 June 2026, would replace PIPEDA's privacy rules with a new Protecting Privacy and Consumer Data Act. It has not passed, so PIPEDA still applies.",
+    "Quebec's private-sector law (amended by Law 25) requires telling callers why and how you record, their rights, and whether recordings may leave Quebec. Storing them with a provider outside Quebec needs a privacy impact assessment and a written agreement."
+  ],
+  "sources": [
+    {
+      "title": "Criminal Code, section 184 (interception of private communications)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-184.html",
+      "kind": "statute"
+    },
+    {
+      "title": "Criminal Code, section 193 (disclosure of intercepted communications)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/c-46/section-193.html",
+      "kind": "statute"
+    },
+    {
+      "title": "Office of the Privacy Commissioner of Canada: Recording of customer telephone calls",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/surveillance/02_05_d_14/",
+      "kind": "regulator"
+    },
+    {
+      "title": "Office of the Privacy Commissioner of Canada: Provincial laws that may apply instead of PIPEDA",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/r_o_p/prov-pipeda/",
+      "kind": "regulator"
+    },
+    {
+      "title": "Commission d'accès à l'information du Québec: Principaux changements apportés par la Loi 25",
+      "url": "https://www.cai.gouv.qc.ca/protection-renseignements-personnels/sujets-et-domaines-dinteret/principaux-changements-loi-25",
+      "kind": "regulator"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "kentucky",
+  "name": "Kentucky",
+  "kind": "us-state",
+  "code": "KY",
+  "region": "us",
+  "phoneConsent": "one-party",
+  "summary": "You may record a call you take part in without the other person's consent. Kentucky's eavesdropping law only bans recording the conversations of others without the consent of at least one party.",
+  "phoneCalls": "Kentucky's eavesdropping law (KRS 526.010 and 526.020) bans using a device to overhear or record a wire or oral communication of others without the consent of at least one party. Because you are a party to your own calls, you may record them. The same rule covers in-person talks. Federal law (18 U.S.C. 2511) is also one-party.",
+  "business": "No notice is needed when your own staff take part in the call. Announce the recording when you call people in all-party states. Kentucky's consumer data protection law (KRS 367.3611 and following), in force since January 1, 2026, covers businesses that handle data of 100,000 consumers a year, or 25,000 if over half their revenue comes from selling personal data.",
+  "disclosure": "Your own consent as a participant is enough in Kentucky. For calls with people in stricter states, say at the start that you record; a person who is warned and keeps talking is generally treated as consenting.",
+  "penalties": "Eavesdropping is a Class D felony: 1-5 years in prison and a fine of $1,000 to $10,000. Disclosing illegally recorded content is a misdemeanor. The eavesdropping law itself gives victims no right to sue.",
+  "statuteRef": "KRS 526.010 and 526.020",
+  "notes": [
+    "The official commentary, which courts may consult, says talk that can be heard through a wall without a device is not protected."
+  ],
+  "sources": [
+    {
+      "title": "18 U.S.C. 2511, federal Wiretap Act (U.S. Code on GovInfo)",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title18/html/USCODE-2023-title18-partI-chap119-sec2511.htm",
+      "kind": "statute"
+    },
+    {
+      "title": "KRS 526.010, Definition of eavesdrop (Kentucky General Assembly)",
+      "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=19948",
+      "kind": "statute"
+    },
+    {
+      "title": "KRS 367.3613, Consumer data protection: application (FindLaw)",
+      "url": "https://codes.findlaw.com/ky/title-xxix-commerce-and-trade/ky-rev-st-sect-367-3613/",
+      "kind": "secondary"
+    },
+    {
+      "title": "RCFP Reporter's Recording Guide: Kentucky",
+      "url": "https://www.rcfp.org/reporters-recording-guide/kentucky/",
+      "kind": "secondary"
+    },
+    {
+      "title": "RCFP: Introduction to the Reporter's Recording Guide",
+      "url": "https://www.rcfp.org/introduction-to-reporters-recording-guide/",
+      "kind": "secondary"
+    }
+  ],
+  "confidence": "high",
+  "lastChecked": "2026-10-14"
+}
